@@ -495,6 +495,15 @@
       "defaultValue": null
     },
     {
+      "name": "Spalva_EEKI",
+      "type": "esriFieldTypeString",
+      "alias": "Spalva_EEKI",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
       "name": "GlobalID",
       "type": "esriFieldTypeGlobalID",
       "alias": "GlobalID",
@@ -550,12 +559,12 @@
         "techBE": 42.85,
         "techSU": 61.6,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 16.6,
+        "Apkrovimas": 16.5,
         "PrijungtKaup": 1.98,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 25.3472,
+        "LaisvaIki10": 25.4,
         "SuN1naktine": 58.707095,
         "BeN1naktine": 22.707095000000002,
         "INV_galia_visi_90proc": null,
@@ -565,6 +574,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 41.1,
         "laisva_naktine": 41.1,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "74ddbabc-e0d6-4fbd-8f23-9bd47ab3b057"
       },
       "geometry": {
@@ -617,12 +627,12 @@
         "techBE": 46.99,
         "techSU": 261.52,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 43.6,
+        "Apkrovimas": 43.2,
         "PrijungtKaup": 3.79,
         "RezKaup": 0.18,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 9.0976,
+        "LaisvaIki10": 9.209,
         "SuN1naktine": 25.041843499999985,
         "BeN1naktine": 2.5418434999999846,
         "INV_galia_visi_90proc": 67.5,
@@ -632,6 +642,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "7b5aa93e-31c8-4153-970d-0839b76eeb6c"
       },
       "geometry": {
@@ -699,6 +710,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "a9fac191-8913-4289-ac31-183dafd889a9"
       },
       "geometry": {
@@ -766,6 +778,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 12.6741,
         "laisva_naktine": 16.4,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "df34e1ce-a256-4e67-b708-0a3d0bad23a3"
       },
       "geometry": {
@@ -823,7 +836,7 @@
         "RezKaup": 0.03,
         "PastotesKint": "Yra",
         "LaisvaLNG": 11.62,
-        "LaisvaIki10": 32.3972,
+        "LaisvaIki10": 32.9075,
         "SuN1naktine": 62.176060000000014,
         "BeN1naktine": 26.176060000000014,
         "INV_galia_visi_90proc": null,
@@ -833,6 +846,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 18.436999999999998,
         "laisva_naktine": 28.7,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "12c027fd-6a6c-4942-b3f5-1f41660305c0"
       },
       "geometry": {
@@ -900,6 +914,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 9.257450000000002,
         "laisva_naktine": 15.064500000000002,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "21d3c5e1-945b-4dac-987e-ac35401a2795"
       },
       "geometry": {
@@ -957,7 +972,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 1.39,
-        "LaisvaIki10": 32,
+        "LaisvaIki10": 39.26,
         "SuN1naktine": 70.816585,
         "BeN1naktine": 34.816585,
         "INV_galia_visi_90proc": null,
@@ -967,6 +982,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.3,
         "laisva_naktine": 35.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "d5e67464-3642-416f-b273-2ae3da2e0206"
       },
       "geometry": {
@@ -1024,7 +1040,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 17.1,
-        "LaisvaIki10": 37.494800000000005,
+        "LaisvaIki10": 37.6584,
         "SuN1naktine": 71.69308,
         "BeN1naktine": 35.69308,
         "INV_galia_visi_90proc": null,
@@ -1034,6 +1050,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 38.3,
         "laisva_naktine": 38.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "35722937-66da-4281-b49d-e7eb2f12cd1b"
       },
       "geometry": {
@@ -1091,7 +1108,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 5.36,
-        "LaisvaIki10": 13.585280000000001,
+        "LaisvaIki10": 14.0639,
         "SuN1naktine": 26.4757425,
         "BeN1naktine": 12.0757425,
         "INV_galia_visi_90proc": null,
@@ -1101,6 +1118,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "557079a8-ff82-49e0-a971-978666f09c2c"
       },
       "geometry": {
@@ -1153,12 +1171,12 @@
         "techBE": 46.99,
         "techSU": 261.52,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 14.8,
+        "Apkrovimas": 14.5,
         "PrijungtKaup": 1.52,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 10.05,
-        "LaisvaIki10": 32.59568,
+        "LaisvaIki10": 32.7565,
         "SuN1naktine": 50.563053999999994,
         "BeN1naktine": 28.063053999999998,
         "INV_galia_visi_90proc": null,
@@ -1168,6 +1186,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "79b61b02-ba17-431f-8ae6-747637b69070"
       },
       "geometry": {
@@ -1220,12 +1239,12 @@
         "techBE": 17.12,
         "techSU": 3.56,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 57.1,
+        "Apkrovimas": 56.1,
         "PrijungtKaup": 1.54,
         "RezKaup": 2.25,
         "PastotesKint": "Yra",
         "LaisvaLNG": 7.88,
-        "LaisvaIki10": 7.22208,
+        "LaisvaIki10": 7.52,
         "SuN1naktine": 36.39945800000001,
         "BeN1naktine": 8.049458000000008,
         "INV_galia_visi_90proc": null,
@@ -1235,6 +1254,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 22.5638,
         "laisva_naktine": 30.6,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "96a02fd7-b6c0-4f9f-a5b3-35aac5f83291"
       },
       "geometry": {
@@ -1302,6 +1322,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.810599999999997,
         "laisva_naktine": 22.9,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "72e4d04b-3ab9-4324-9325-7f3797844be7"
       },
       "geometry": {
@@ -1354,12 +1375,12 @@
         "techBE": 25.11,
         "techSU": 13.74,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 78,
+        "Apkrovimas": 52.8,
         "PrijungtKaup": 0.11,
         "RezKaup": 5.18,
         "PastotesKint": "Nėra",
         "LaisvaLNG": 8.69,
-        "LaisvaIki10": 0.49110000000000004,
+        "LaisvaIki10": 6.7927,
         "SuN1naktine": 28.95693,
         "BeN1naktine": 6.45693,
         "INV_galia_visi_90proc": null,
@@ -1369,6 +1390,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 43.9754,
         "laisva_naktine": 63.379,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "e3ea5877-a0f5-4f92-9346-5d904d491899"
       },
       "geometry": {
@@ -1421,12 +1443,12 @@
         "techBE": 0.77,
         "techSU": 0.13,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 35.3,
+        "Apkrovimas": 35.7,
         "PrijungtKaup": 0.43,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 3.44,
-        "LaisvaIki10": 2.81496,
+        "LaisvaIki10": 2.79424,
         "SuN1naktine": 2.9879700000000002,
         "BeN1naktine": 2.9879700000000002,
         "INV_galia_visi_90proc": null,
@@ -1436,6 +1458,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.07277,
         "laisva_naktine": 64.5864,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "1cd5581a-8bc5-404f-8ec2-c4827ef103cd"
       },
       "geometry": {
@@ -1488,12 +1511,12 @@
         "techBE": 20.48,
         "techSU": 53.37,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 0.8,
+        "Apkrovimas": 0.5,
         "PrijungtKaup": 0.25,
         "RezKaup": 0.01,
         "PastotesKint": "Yra",
         "LaisvaLNG": 6.06,
-        "LaisvaIki10": 19.79336,
+        "LaisvaIki10": 19.868,
         "SuN1naktine": 40.7928355,
         "BeN1naktine": 18.2928355,
         "INV_galia_visi_90proc": null,
@@ -1503,6 +1526,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.3,
         "laisva_naktine": 35.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "60f03d16-2053-4a47-a0af-b539429e9235"
       },
       "geometry": {
@@ -1555,12 +1579,12 @@
         "techBE": 12.55,
         "techSU": 100.65,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 0.2,
+        "Apkrovimas": 0,
         "PrijungtKaup": 0.11,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 4.3,
-        "LaisvaIki10": 5.02968,
+        "LaisvaIki10": 5.04,
         "SuN1naktine": 5.2163949999999994,
         "BeN1naktine": 5.2163949999999994,
         "INV_galia_visi_90proc": null,
@@ -1570,6 +1594,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 20.414459999999995,
         "laisva_naktine": 26.848139999999997,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "007126b3-7ef6-4b1b-82d5-8cdd8d6fdda5"
       },
       "geometry": {
@@ -1627,7 +1652,7 @@
         "RezKaup": 1.58,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 15.16856,
+        "LaisvaIki10": 15.2168,
         "SuN1naktine": 21.7785875,
         "BeN1naktine": 7.3785875,
         "INV_galia_visi_90proc": null,
@@ -1637,6 +1662,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.3,
         "laisva_naktine": 35.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "61e253ae-af26-4af6-9bec-caec901e4216"
       },
       "geometry": {
@@ -1689,12 +1715,12 @@
         "techBE": 22.03,
         "techSU": 62.54,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 72.3,
+        "Apkrovimas": 62.1,
         "PrijungtKaup": 0.89,
         "RezKaup": 0.3,
         "PastotesKint": "Nėra",
         "LaisvaLNG": 2.69,
-        "LaisvaIki10": 1.9358,
+        "LaisvaIki10": 4.479,
         "SuN1naktine": 28.233937500000007,
         "BeN1naktine": 5.733937500000007,
         "INV_galia_visi_90proc": null,
@@ -1704,6 +1730,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 29.4207,
         "laisva_naktine": 29.5,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "cb22087b-e0c8-4235-afe7-cd18cad804ce"
       },
       "geometry": {
@@ -1756,12 +1783,12 @@
         "techBE": 4.03,
         "techSU": 4.69,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 3.8,
+        "Apkrovimas": 5.1,
         "PrijungtKaup": 0.95,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 19.052,
+        "LaisvaIki10": 19.1875,
         "SuN1naktine": 30.111387499999992,
         "BeN1naktine": 7.611387499999992,
         "INV_galia_visi_90proc": null,
@@ -1771,6 +1798,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 48.2875,
         "laisva_naktine": 49.1,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "9118826d-59d7-41d3-8012-a104de80f5a1"
       },
       "geometry": {
@@ -1823,12 +1851,12 @@
         "techBE": 12.55,
         "techSU": 100.65,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 38.1,
+        "Apkrovimas": 26.9,
         "PrijungtKaup": 1.19,
         "RezKaup": 0.14,
         "PastotesKint": "Yra",
         "LaisvaLNG": 2.06,
-        "LaisvaIki10": 6.70761,
+        "LaisvaIki10": 8.496799999999999,
         "SuN1naktine": 15.5604225,
         "BeN1naktine": 1.1604224999999992,
         "INV_galia_visi_90proc": null,
@@ -1838,6 +1866,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 20.414459999999995,
         "laisva_naktine": 26.848139999999997,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "dbb62b8d-dbc8-4c3a-9395-928c7598b900"
       },
       "geometry": {
@@ -1890,12 +1919,12 @@
         "techBE": 9.62,
         "techSU": 24.86,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 19.7,
+        "Apkrovimas": 19.8,
         "PrijungtKaup": 0.07,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 4.88,
-        "LaisvaIki10": 3.79968,
+        "LaisvaIki10": 3.7952,
         "SuN1naktine": 5.123685,
         "BeN1naktine": 5.123685,
         "INV_galia_visi_90proc": null,
@@ -1905,6 +1934,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0.1454999999999984,
         "laisva_naktine": 41.5,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "3ffcad09-73eb-4169-8e16-a4c5ecbeec4b"
       },
       "geometry": {
@@ -1962,7 +1992,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 6.78,
-        "LaisvaIki10": 13.1402,
+        "LaisvaIki10": 14.4665,
         "SuN1naktine": 28.132005,
         "BeN1naktine": 13.732005000000001,
         "INV_galia_visi_90proc": null,
@@ -1972,6 +2002,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 43.9754,
         "laisva_naktine": 63.379,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "2ec79113-3b65-4b99-9f38-b4922bf35adc"
       },
       "geometry": {
@@ -2024,12 +2055,12 @@
         "techBE": 32.67,
         "techSU": 13.64,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 119.6,
+        "Apkrovimas": 61.9,
         "PrijungtKaup": 2.08,
         "RezKaup": 2.41,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 0,
+        "LaisvaIki10": 7.2335,
         "SuN1naktine": 45.40906899999999,
         "BeN1naktine": 9.409068999999992,
         "INV_galia_visi_90proc": null,
@@ -2039,6 +2070,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.140699999999995,
         "laisva_naktine": 51.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "e6fd05de-5f33-4436-aa22-702512604d4a"
       },
       "geometry": {
@@ -2096,7 +2128,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 8.03,
-        "LaisvaIki10": 7.39309,
+        "LaisvaIki10": 7.392,
         "SuN1naktine": 7.62366,
         "BeN1naktine": 7.62366,
         "INV_galia_visi_90proc": null,
@@ -2106,6 +2138,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 17.65982,
         "laisva_naktine": 49,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "95bc8929-0fac-4daf-995a-617b67c29b85"
       },
       "geometry": {
@@ -2173,6 +2206,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 34.9,
         "laisva_naktine": 34.9,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "c31ee68f-51e8-4ed5-8862-94047cabf4b0"
       },
       "geometry": {
@@ -2225,12 +2259,12 @@
         "techBE": 46.99,
         "techSU": 261.52,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 8.6,
+        "Apkrovimas": 9.7,
         "PrijungtKaup": 0.66,
         "RezKaup": 0.01,
         "PastotesKint": "Yra",
         "LaisvaLNG": 4.45,
-        "LaisvaIki10": 7.13963,
+        "LaisvaIki10": 7.0265,
         "SuN1naktine": 15.369892499999999,
         "BeN1naktine": 6.369892499999999,
         "INV_galia_visi_90proc": null,
@@ -2240,6 +2274,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "ea18f4fe-dfeb-41df-8903-ddb19f2c95fd"
       },
       "geometry": {
@@ -2292,12 +2327,12 @@
         "techBE": 32.67,
         "techSU": 13.64,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 30.7,
+        "Apkrovimas": 47.5,
         "PrijungtKaup": 1.3,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 12.32436,
+        "LaisvaIki10": 12.3946,
         "SuN1naktine": 26.23375550000001,
         "BeN1naktine": 3.7337555000000116,
         "INV_galia_visi_90proc": null,
@@ -2307,6 +2342,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.140699999999995,
         "laisva_naktine": 51.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "cc4a9513-1888-4d8d-b166-00db7d029ecd"
       },
       "geometry": {
@@ -2374,6 +2410,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "c31a544b-a3cd-4748-b67a-16065c9ab746"
       },
       "geometry": {
@@ -2426,12 +2463,12 @@
         "techBE": 42.99,
         "techSU": 157.14,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 2.7,
+        "Apkrovimas": 2.4,
         "PrijungtKaup": 3.17,
         "RezKaup": 0.01,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 19.3184,
+        "LaisvaIki10": 19.4115,
         "SuN1naktine": 33.169634999999985,
         "BeN1naktine": 10.669634999999987,
         "INV_galia_visi_90proc": null,
@@ -2441,6 +2478,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 38.3,
         "laisva_naktine": 38.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "eee01d21-4045-4e2f-bce5-b8650e937de6"
       },
       "geometry": {
@@ -2493,12 +2531,12 @@
         "techBE": 10.67,
         "techSU": 7.68,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 16.3,
+        "Apkrovimas": 16.4,
         "PrijungtKaup": 0.03,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 4.62,
-        "LaisvaIki10": 4.01072,
+        "LaisvaIki10": 4.004,
         "SuN1naktine": 4.5894125,
         "BeN1naktine": 4.5894125,
         "INV_galia_visi_90proc": null,
@@ -2508,6 +2546,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 7.790400000000002,
         "laisva_naktine": 27.15471,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "8d0179ad-9c0f-45b9-95a6-eb8c08d9b399"
       },
       "geometry": {
@@ -2560,12 +2599,12 @@
         "techBE": 20.48,
         "techSU": 53.37,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 13,
+        "Apkrovimas": 10.1,
         "PrijungtKaup": 2.03,
         "RezKaup": 0.02,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 16.746080000000003,
+        "LaisvaIki10": 17.48,
         "SuN1naktine": 29.570420499999997,
         "BeN1naktine": 7.070420499999997,
         "INV_galia_visi_90proc": null,
@@ -2575,6 +2614,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.3,
         "laisva_naktine": 35.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "f3971a57-c565-43ca-8f56-8f36074e74af"
       },
       "geometry": {
@@ -2632,7 +2672,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 14.8154,
+        "LaisvaIki10": 15.77,
         "SuN1naktine": 26.136557,
         "BeN1naktine": 11.736557000000001,
         "INV_galia_visi_90proc": null,
@@ -2642,6 +2682,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 47.7052,
         "laisva_naktine": 58.8,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "875b275b-99ce-47d5-821f-8370136ba246"
       },
       "geometry": {
@@ -2709,6 +2750,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 20.414459999999995,
         "laisva_naktine": 26.848139999999997,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "8420b50a-26a1-4375-b269-7b8c0ef99d94"
       },
       "geometry": {
@@ -2761,12 +2803,12 @@
         "techBE": 9.62,
         "techSU": 24.86,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 114.3,
+        "Apkrovimas": 77.8,
         "PrijungtKaup": 0.83,
         "RezKaup": 0.02,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 0,
+        "LaisvaIki10": 0.348,
         "SuN1naktine": 14.847035500000006,
         "BeN1naktine": 0.44703550000000547,
         "INV_galia_visi_90proc": null,
@@ -2776,6 +2818,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0.1454999999999984,
         "laisva_naktine": 41.5,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "552f5b4b-71f5-4e45-8574-dd73a3a1a1ad"
       },
       "geometry": {
@@ -2833,7 +2876,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 3.89,
-        "LaisvaIki10": 22.26016,
+        "LaisvaIki10": 22.8545,
         "SuN1naktine": 38.4209915,
         "BeN1naktine": 15.920991499999998,
         "INV_galia_visi_90proc": null,
@@ -2843,6 +2886,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 28.7,
         "laisva_naktine": 28.7,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "a1d99018-9965-40b3-b36e-120458dd3e39"
       },
       "geometry": {
@@ -2895,12 +2939,12 @@
         "techBE": 12.55,
         "techSU": 100.65,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 247.7,
+        "Apkrovimas": 51,
         "PrijungtKaup": 0.16,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 0,
+        "LaisvaIki10": 2.896,
         "SuN1naktine": 54.03344600000001,
         "BeN1naktine": 0,
         "INV_galia_visi_90proc": null,
@@ -2910,6 +2954,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 20.414459999999995,
         "laisva_naktine": 26.848139999999997,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "857f2db5-042e-4b69-9141-99b739364dfb"
       },
       "geometry": {
@@ -2967,7 +3012,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 9.33,
-        "LaisvaIki10": 23.05728,
+        "LaisvaIki10": 23.174599999999998,
         "SuN1naktine": 43.2511865,
         "BeN1naktine": 20.7511865,
         "INV_galia_visi_90proc": null,
@@ -2977,6 +3022,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 28.7,
         "laisva_naktine": 28.7,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "cdfc3625-42ba-4ccd-8a6a-91af579291c9"
       },
       "geometry": {
@@ -3029,12 +3075,12 @@
         "techBE": 46.99,
         "techSU": 261.52,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 79.2,
+        "Apkrovimas": 76.9,
         "PrijungtKaup": 2.21,
         "RezKaup": 0.02,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 0.1336,
+        "LaisvaIki10": 0.502,
         "SuN1naktine": 13.873155999999979,
         "BeN1naktine": 0,
         "INV_galia_visi_90proc": null,
@@ -3044,6 +3090,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "bf7594e9-98e9-4a3f-82d3-e923453e7242"
       },
       "geometry": {
@@ -3096,12 +3143,12 @@
         "techBE": 16.9,
         "techSU": 35.89,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 20.2,
+        "Apkrovimas": 19.9,
         "PrijungtKaup": 6.16,
         "RezKaup": 0.07,
         "PastotesKint": "Nėra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 9.56132,
+        "LaisvaIki10": 9.62375,
         "SuN1naktine": 10.651867500000009,
         "BeN1naktine": 0,
         "INV_galia_visi_90proc": null,
@@ -3111,6 +3158,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 17.65982,
         "laisva_naktine": 49,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "b07f5ef8-6ff3-459e-93cb-ea3e398913da"
       },
       "geometry": {
@@ -3163,12 +3211,12 @@
         "techBE": 5.61,
         "techSU": 26.02,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 9.9,
+        "Apkrovimas": 6,
         "PrijungtKaup": 0.49,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 11.81284,
+        "LaisvaIki10": 12.2038,
         "SuN1naktine": 24.069976,
         "BeN1naktine": 9.669975999999998,
         "INV_galia_visi_90proc": null,
@@ -3178,6 +3226,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.5234,
         "laisva_naktine": 15.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "667e95a6-7821-47b5-8613-2783db711a14"
       },
       "geometry": {
@@ -3230,12 +3279,12 @@
         "techBE": 42.85,
         "techSU": 61.6,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 15.1,
+        "Apkrovimas": 14.9,
         "PrijungtKaup": 0.86,
         "RezKaup": 0.02,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 16.22084,
+        "LaisvaIki10": 16.271,
         "SuN1naktine": 52.172818500000005,
         "BeN1naktine": 16.1728185,
         "INV_galia_visi_90proc": 72,
@@ -3245,6 +3294,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 41.1,
         "laisva_naktine": 41.1,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "dd4a171b-3c7a-4c61-8c56-db8fd65bf83e"
       },
       "geometry": {
@@ -3312,6 +3362,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 12.64375,
         "laisva_naktine": 18.91575,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "f9f96272-dd07-483c-a1e0-d14d9e1af846"
       },
       "geometry": {
@@ -3364,12 +3415,12 @@
         "techBE": 19.07,
         "techSU": 5.94,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 15.8,
+        "Apkrovimas": 11.6,
         "PrijungtKaup": 1.33,
         "RezKaup": 0.03,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 16.0615,
+        "LaisvaIki10": 17.096,
         "SuN1naktine": 32.70497800000001,
         "BeN1naktine": 10.204978000000013,
         "INV_galia_visi_90proc": 72,
@@ -3379,6 +3430,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 7.088520000000003,
         "laisva_naktine": 34,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "c070b881-a13b-4186-b92d-e2260d2447c7"
       },
       "geometry": {
@@ -3431,12 +3483,12 @@
         "techBE": 12.31,
         "techSU": 2.43,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 1,
+        "Apkrovimas": 0.9,
         "PrijungtKaup": 0.01,
         "RezKaup": 1.5,
         "PastotesKint": "Nėra",
         "LaisvaLNG": 4.12,
-        "LaisvaIki10": 4.98032,
+        "LaisvaIki10": 4.9828,
         "SuN1naktine": 3.730565,
         "BeN1naktine": 3.730565,
         "INV_galia_visi_90proc": null,
@@ -3446,6 +3498,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 24.24855,
         "laisva_naktine": 36.2,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "4fea5c5c-5db6-47af-b484-3366d9a5889a"
       },
       "geometry": {
@@ -3498,12 +3551,12 @@
         "techBE": 20.07,
         "techSU": 2.5,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 4.3,
+        "Apkrovimas": 4,
         "PrijungtKaup": 0.24,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 12.1061,
+        "LaisvaIki10": 12.1565,
         "SuN1naktine": 25.64323,
         "BeN1naktine": 11.24323,
         "INV_galia_visi_90proc": null,
@@ -3513,6 +3566,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 32,
         "laisva_naktine": 32,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "8c07a28d-66df-43bf-9123-97fd8e7df4cc"
       },
       "geometry": {
@@ -3565,12 +3619,12 @@
         "techBE": 0.77,
         "techSU": 0.13,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 77.8,
+        "Apkrovimas": 76.1,
         "PrijungtKaup": 0.8,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 0.3478,
+        "LaisvaIki10": 0.6296,
         "SuN1naktine": 9.7337065,
         "BeN1naktine": 0,
         "INV_galia_visi_90proc": null,
@@ -3580,6 +3634,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.07277,
         "laisva_naktine": 64.5864,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "5b6e20a2-2ce0-4914-b0b5-efce63a7c7cf"
       },
       "geometry": {
@@ -3647,6 +3702,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "88ca2e8f-e1c6-489d-ae7f-0eb76e231cd6"
       },
       "geometry": {
@@ -3704,7 +3760,7 @@
         "RezKaup": 0.49,
         "PastotesKint": "Yra",
         "LaisvaLNG": 2.52,
-        "LaisvaIki10": 13.84304,
+        "LaisvaIki10": 12.8,
         "SuN1naktine": 26.9858325,
         "BeN1naktine": 12.5858325,
         "INV_galia_visi_90proc": null,
@@ -3714,6 +3770,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 38.4,
         "laisva_naktine": 38.4,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "80f56507-c59d-4ebb-b245-f3f71185eb98"
       },
       "geometry": {
@@ -3766,12 +3823,12 @@
         "techBE": 16.9,
         "techSU": 35.89,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 30.3,
+        "Apkrovimas": 29.9,
         "PrijungtKaup": 0.67,
         "RezKaup": 0.02,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 4.97204,
+        "LaisvaIki10": 5.0062,
         "SuN1naktine": 12.067571000000004,
         "BeN1naktine": 3.0675710000000045,
         "INV_galia_visi_90proc": null,
@@ -3781,6 +3838,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 17.65982,
         "laisva_naktine": 49,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "74199c79-4583-41f8-b58e-cbcd2cc589e9"
       },
       "geometry": {
@@ -3833,12 +3891,12 @@
         "techBE": 0.77,
         "techSU": 0.13,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 93.9,
+        "Apkrovimas": 68.4,
         "PrijungtKaup": 0.05,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 7.52,
-        "LaisvaIki10": 0,
+        "LaisvaIki10": 1.1632,
         "SuN1naktine": 4.481557500000001,
         "BeN1naktine": 4.481557500000001,
         "INV_galia_visi_90proc": null,
@@ -3848,6 +3906,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.07277,
         "laisva_naktine": 64.5864,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "5c30852f-23b4-4134-8678-fa467983b6f1"
       },
       "geometry": {
@@ -3900,12 +3959,12 @@
         "techBE": 16.65,
         "techSU": 0,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 89.6,
+        "Apkrovimas": 30,
         "PrijungtKaup": 0.48,
         "RezKaup": 4.91,
         "PastotesKint": "Nėra",
         "LaisvaLNG": 13.26,
-        "LaisvaIki10": 0,
+        "LaisvaIki10": 12.5112,
         "SuN1naktine": 18.786490000000008,
         "BeN1naktine": 0,
         "INV_galia_visi_90proc": null,
@@ -3915,6 +3974,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 44.13512,
         "laisva_naktine": 47.011959999999995,
+        "Spalva_EEKI": "Oranžinė",
         "GlobalID": "574e1a30-c707-479f-bc96-8997dd0b1a75"
       },
       "geometry": {
@@ -3967,12 +4027,12 @@
         "techBE": 13.59,
         "techSU": 1.9,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 93.1,
+        "Apkrovimas": 60.8,
         "PrijungtKaup": 1.57,
         "RezKaup": 3.24,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 0,
+        "LaisvaIki10": 3.065,
         "SuN1naktine": 17.625153000000015,
         "BeN1naktine": 0,
         "INV_galia_visi_90proc": 45,
@@ -3982,6 +4042,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.810599999999997,
         "laisva_naktine": 22.9,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "d6f2c87c-082c-49cb-9555-514c7b7fe211"
       },
       "geometry": {
@@ -4034,12 +4095,12 @@
         "techBE": 10.67,
         "techSU": 7.68,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 79.2,
+        "Apkrovimas": 75.1,
         "PrijungtKaup": 0.48,
         "RezKaup": 4.79,
         "PastotesKint": "Nėra",
         "LaisvaLNG": 6.66,
-        "LaisvaIki10": 0.12165000000000001,
+        "LaisvaIki10": 0.788,
         "SuN1naktine": 9.266338499999996,
         "BeN1naktine": 0,
         "INV_galia_visi_90proc": null,
@@ -4049,6 +4110,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 7.790400000000002,
         "laisva_naktine": 27.15471,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "327809e5-3435-4558-9adc-73c1c5121759"
       },
       "geometry": {
@@ -4101,12 +4163,12 @@
         "techBE": 5.47,
         "techSU": 15.96,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 1.4,
+        "Apkrovimas": 1.2,
         "PrijungtKaup": 0.67,
         "RezKaup": 0.5,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 12.57384,
+        "LaisvaIki10": 12.602,
         "SuN1naktine": 24.556612500000004,
         "BeN1naktine": 2.0566125000000053,
         "INV_galia_visi_90proc": null,
@@ -4116,6 +4178,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 9.257450000000002,
         "laisva_naktine": 15.064500000000002,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "1fa81040-cab1-4131-b5c0-db32b175ea94"
       },
       "geometry": {
@@ -4168,12 +4231,12 @@
         "techBE": 42.39,
         "techSU": 115.99,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 23.4,
+        "Apkrovimas": 35.7,
         "PrijungtKaup": 1.96,
         "RezKaup": 0,
         "PastotesKint": "Nėra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 14.15897,
+        "LaisvaIki10": 14.288,
         "SuN1naktine": 30.34179850000001,
         "BeN1naktine": 7.84179850000001,
         "INV_galia_visi_90proc": null,
@@ -4183,6 +4246,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 47.7052,
         "laisva_naktine": 58.8,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "26efe6c8-6b57-42cc-a32e-252f72fe1e8d"
       },
       "geometry": {
@@ -4235,12 +4299,12 @@
         "techBE": 12.55,
         "techSU": 100.65,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 1.7,
+        "Apkrovimas": 2.1,
         "PrijungtKaup": 0.03,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 5.28,
-        "LaisvaIki10": 4.93011,
+        "LaisvaIki10": 4.908,
         "SuN1naktine": 5.12916,
         "BeN1naktine": 5.12916,
         "INV_galia_visi_90proc": null,
@@ -4250,6 +4314,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 20.414459999999995,
         "laisva_naktine": 26.848139999999997,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "a6967190-9a8f-48c4-8d6d-0f1231b7361e"
       },
       "geometry": {
@@ -4302,12 +4367,12 @@
         "techBE": 6.38,
         "techSU": 17.99,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 23.7,
+        "Apkrovimas": 23.4,
         "PrijungtKaup": 0.54,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 3.27,
-        "LaisvaIki10": 9.00552,
+        "LaisvaIki10": 9.06,
         "SuN1naktine": 24.874187499999998,
         "BeN1naktine": 10.4741875,
         "INV_galia_visi_90proc": null,
@@ -4317,6 +4382,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 3.5,
         "laisva_naktine": 15.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "33602446-3369-4fe9-9d5b-b42ba1632fe2"
       },
       "geometry": {
@@ -4374,7 +4440,7 @@
         "RezKaup": 0.01,
         "PastotesKint": "Yra",
         "LaisvaLNG": 6.9,
-        "LaisvaIki10": 20.2364,
+        "LaisvaIki10": 20.3135,
         "SuN1naktine": 38.5709395,
         "BeN1naktine": 16.0709395,
         "INV_galia_visi_90proc": null,
@@ -4384,6 +4450,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 40.5,
         "laisva_naktine": 40.5,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "058f7d4d-0d6d-4f71-bf0d-b89223a8adb8"
       },
       "geometry": {
@@ -4451,6 +4518,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 29.4207,
         "laisva_naktine": 29.5,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "6e2dd0d6-a86f-424e-8c61-a175a26f266a"
       },
       "geometry": {
@@ -4503,12 +4571,12 @@
         "techBE": 3.49,
         "techSU": 0.41,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": null,
+        "Apkrovimas": 64.5,
         "PrijungtKaup": 0.28,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 8.04,
-        "LaisvaIki10": 12.8,
+        "LaisvaIki10": 2.4875,
         "SuN1naktine": 8.285025000000001,
         "BeN1naktine": 8.285025000000001,
         "INV_galia_visi_90proc": null,
@@ -4518,6 +4586,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 5.581899999999999,
         "laisva_naktine": 13.4296,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "00d1ecbf-8d4f-4936-a3b4-b665879af9c0"
       },
       "geometry": {
@@ -4575,7 +4644,7 @@
         "RezKaup": 0.29,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 32,
+        "LaisvaIki10": 37.742,
         "SuN1naktine": 68.124375,
         "BeN1naktine": 32.124375,
         "INV_galia_visi_90proc": 72,
@@ -4585,6 +4654,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.3,
         "laisva_naktine": 35.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "f0528308-b882-4de6-b8e0-3f602970e098"
       },
       "geometry": {
@@ -4637,12 +4707,12 @@
         "techBE": 31.22,
         "techSU": 0,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 23.3,
+        "Apkrovimas": 30.8,
         "PrijungtKaup": 0.86,
         "RezKaup": 4.62,
         "PastotesKint": "Nėra",
         "LaisvaLNG": 12.68,
-        "LaisvaIki10": 22.668,
+        "LaisvaIki10": 22.76,
         "SuN1naktine": 48.2169265,
         "BeN1naktine": 12.216926499999996,
         "INV_galia_visi_90proc": null,
@@ -4652,6 +4722,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 82.31008,
         "laisva_naktine": 86.06892,
+        "Spalva_EEKI": "Oranžinė",
         "GlobalID": "3441f683-7b69-4ae6-8dc1-0e1b68b87106"
       },
       "geometry": {
@@ -4709,7 +4780,7 @@
         "RezKaup": 0.24,
         "PastotesKint": "Yra",
         "LaisvaLNG": 3.46,
-        "LaisvaIki10": 55.152,
+        "LaisvaIki10": 55.866,
         "SuN1naktine": 95.3678305,
         "BeN1naktine": 44.9678305,
         "INV_galia_visi_90proc": null,
@@ -4719,6 +4790,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 38.3,
         "laisva_naktine": 38.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "e6909b81-51fd-4c83-999e-01b22fd86a3f"
       },
       "geometry": {
@@ -4771,12 +4843,12 @@
         "techBE": 46.99,
         "techSU": 261.52,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 38.5,
+        "Apkrovimas": 38.4,
         "PrijungtKaup": 4.84,
         "RezKaup": 0.02,
         "PastotesKint": "Nėra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 16.61366,
+        "LaisvaIki10": 16.6448,
         "SuN1naktine": 40.37893949999996,
         "BeN1naktine": 4.378939499999959,
         "INV_galia_visi_90proc": 113.4,
@@ -4786,6 +4858,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "c571a62f-6c1c-4efe-b2eb-28dc785c88a5"
       },
       "geometry": {
@@ -4853,6 +4926,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "f151bde5-6073-47ce-8049-f6a74f78a512"
       },
       "geometry": {
@@ -4910,7 +4984,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 9.21,
-        "LaisvaIki10": 7.5201199999999995,
+        "LaisvaIki10": 7.51936,
         "SuN1naktine": 8.5951225,
         "BeN1naktine": 8.5951225,
         "INV_galia_visi_90proc": null,
@@ -4920,6 +4994,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.810599999999997,
         "laisva_naktine": 22.9,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "845b5bdf-b299-4dcf-b4b3-861e50ca5eb6"
       },
       "geometry": {
@@ -4972,12 +5047,12 @@
         "techBE": 4,
         "techSU": 0.99,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 48.9,
+        "Apkrovimas": 44.5,
         "PrijungtKaup": 0.06,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 4.65,
-        "LaisvaIki10": 1.9584000000000001,
+        "LaisvaIki10": 2.235,
         "SuN1naktine": 2.64504,
         "BeN1naktine": 2.64504,
         "INV_galia_visi_90proc": null,
@@ -4987,6 +5062,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 12.6741,
         "laisva_naktine": 16.4,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "fd03450e-44fb-4c60-adf0-da8a66d3680c"
       },
       "geometry": {
@@ -5039,7 +5115,7 @@
         "techBE": 13.63,
         "techSU": 7.88,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 17.6,
+        "Apkrovimas": 15.7,
         "PrijungtKaup": 1.57,
         "RezKaup": 15.39,
         "PastotesKint": "Yra",
@@ -5054,6 +5130,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 38.08376,
         "laisva_naktine": 47.4,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "cff423d4-b5af-4439-ae0b-a170e1c55747"
       },
       "geometry": {
@@ -5121,6 +5198,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 24.24855,
         "laisva_naktine": 36.2,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "d09d471a-da5b-4cce-bebf-22a0b5c8ae9d"
       },
       "geometry": {
@@ -5188,6 +5266,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 21.0551,
         "laisva_naktine": 34.1843,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "f861f00f-1e3c-4fce-b7c8-994db2545c45"
       },
       "geometry": {
@@ -5240,12 +5319,12 @@
         "techBE": 14.15,
         "techSU": 37.69,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 14.6,
+        "Apkrovimas": 17.3,
         "PrijungtKaup": 0.63,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 9.91,
-        "LaisvaIki10": 10.45772,
+        "LaisvaIki10": 11.0675,
         "SuN1naktine": 25.13278,
         "BeN1naktine": 10.73278,
         "INV_galia_visi_90proc": null,
@@ -5255,6 +5334,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 21.0551,
         "laisva_naktine": 34.1843,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "25e0e518-fa10-4789-845f-c5e915c346a9"
       },
       "geometry": {
@@ -5322,6 +5402,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 7.088520000000003,
         "laisva_naktine": 34,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "6c4aaad7-0ef9-4bca-8fe6-d86092151781"
       },
       "geometry": {
@@ -5379,7 +5460,7 @@
         "RezKaup": 3.43,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 31.80612,
+        "LaisvaIki10": 26.128,
         "SuN1naktine": 96.5333545,
         "BeN1naktine": 67.7333545,
         "INV_galia_visi_90proc": null,
@@ -5389,6 +5470,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 29.4207,
         "laisva_naktine": 29.5,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "fe055093-430a-4b68-aada-42b5810a5250"
       },
       "geometry": {
@@ -5441,12 +5523,12 @@
         "techBE": 14.15,
         "techSU": 37.69,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 118.9,
+        "Apkrovimas": 64.5,
         "PrijungtKaup": 0.13,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 4.46,
-        "LaisvaIki10": 0,
+        "LaisvaIki10": 0.9783999999999999,
         "SuN1naktine": 2.774103,
         "BeN1naktine": 2.774103,
         "INV_galia_visi_90proc": null,
@@ -5456,6 +5538,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 21.0551,
         "laisva_naktine": 34.1843,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "2da70f75-b319-4685-b59e-eb789b8931d0"
       },
       "geometry": {
@@ -5508,12 +5591,12 @@
         "techBE": 5.58,
         "techSU": 0.64,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 16.4,
+        "Apkrovimas": 16.5,
         "PrijungtKaup": 0.1,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 4.92,
-        "LaisvaIki10": 4.00406,
+        "LaisvaIki10": 4.0038,
         "SuN1naktine": 4.04044,
         "BeN1naktine": 4.04044,
         "INV_galia_visi_90proc": null,
@@ -5523,6 +5606,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 9.6025,
         "laisva_naktine": 39.79874,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "9533e6fb-05ca-45db-82c1-6a77ddb370e2"
       },
       "geometry": {
@@ -5580,7 +5664,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 21.47904,
+        "LaisvaIki10": 23.357200000000002,
         "SuN1naktine": 42.086262500000004,
         "BeN1naktine": 19.5862625,
         "INV_galia_visi_90proc": 72,
@@ -5590,6 +5674,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 17.65982,
         "laisva_naktine": 49,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "0f124d27-6a1f-475e-8a51-faa0138b78ad"
       },
       "geometry": {
@@ -5642,12 +5727,12 @@
         "techBE": 5.47,
         "techSU": 15.96,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 13.4,
+        "Apkrovimas": 13.3,
         "PrijungtKaup": 0.13,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 8.48,
-        "LaisvaIki10": 6.660399999999999,
+        "LaisvaIki10": 6.6672,
         "SuN1naktine": 7.512687499999999,
         "BeN1naktine": 7.512687499999999,
         "INV_galia_visi_90proc": null,
@@ -5657,6 +5742,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 9.257450000000002,
         "laisva_naktine": 15.064500000000002,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "2968dcb0-b341-47bb-bbb5-9dd52efc9061"
       },
       "geometry": {
@@ -5709,12 +5795,12 @@
         "techBE": 14.2,
         "techSU": 2.4,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 24.2,
+        "Apkrovimas": 24.8,
         "PrijungtKaup": 0.53,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 2.72,
-        "LaisvaIki10": 8.9212,
+        "LaisvaIki10": 8.828,
         "SuN1naktine": 22.3023405,
         "BeN1naktine": 7.9023404999999975,
         "INV_galia_visi_90proc": null,
@@ -5724,6 +5810,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 27.44012,
         "laisva_naktine": 30.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "a69af2b6-d8b4-48b9-b927-5df584442e46"
       },
       "geometry": {
@@ -5776,7 +5863,7 @@
         "techBE": 1.81,
         "techSU": 0.77,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 13.4,
+        "Apkrovimas": 21.3,
         "PrijungtKaup": 0.17,
         "RezKaup": 0.43,
         "PastotesKint": "Yra",
@@ -5791,6 +5878,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 7.357999999999999,
         "laisva_naktine": 8.7,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "18e3f70e-4282-4535-9e20-8636fbb9fc02"
       },
       "geometry": {
@@ -5843,12 +5931,12 @@
         "techBE": 42.85,
         "techSU": 61.6,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 0,
+        "Apkrovimas": 6.6,
         "PrijungtKaup": 0.28,
         "RezKaup": 0.04,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 38.0404,
+        "LaisvaIki10": 29.066599999999998,
         "SuN1naktine": 46.83526850000001,
         "BeN1naktine": 18.48526850000001,
         "INV_galia_visi_90proc": 128.70000000000002,
@@ -5858,6 +5946,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 41.1,
         "laisva_naktine": 41.1,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "1ea66225-f905-4c73-a859-112883989aea"
       },
       "geometry": {
@@ -5917,7 +6006,7 @@
         "LaisvaLNG": 0,
         "LaisvaIki10": 8.2955,
         "SuN1naktine": 16.640275499999994,
-        "BeN1naktine": 2.240275499999992,
+        "BeN1naktine": 2.240275499999994,
         "INV_galia_visi_90proc": 45,
         "INV_laisva_galia_N1": 0.68,
         "INV_laisva_galia": 23.18,
@@ -5925,6 +6014,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 26.558819999999997,
         "laisva_naktine": 43.8,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "b4c0c834-eebf-4bbb-b99b-b36f2ef350b3"
       },
       "geometry": {
@@ -5992,6 +6082,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0.1454999999999984,
         "laisva_naktine": 41.5,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "1c3c48b0-7781-410d-a630-48cb86d66963"
       },
       "geometry": {
@@ -6049,7 +6140,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 4.35,
-        "LaisvaIki10": 4.13824,
+        "LaisvaIki10": 4.142399999999999,
         "SuN1naktine": 4.81615,
         "BeN1naktine": 4.81615,
         "INV_galia_visi_90proc": null,
@@ -6059,6 +6150,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 12.6741,
         "laisva_naktine": 16.4,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "3cfd664d-087f-4c32-8354-791cbfa0a90b"
       },
       "geometry": {
@@ -6111,12 +6203,12 @@
         "techBE": 46.99,
         "techSU": 261.52,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 14.5,
+        "Apkrovimas": 14.4,
         "PrijungtKaup": 0.86,
         "RezKaup": 0.18,
         "PastotesKint": "Yra",
         "LaisvaLNG": 7.14,
-        "LaisvaIki10": 16.3725,
+        "LaisvaIki10": 16.4,
         "SuN1naktine": 38.821985000000005,
         "BeN1naktine": 16.321985,
         "INV_galia_visi_90proc": null,
@@ -6126,6 +6218,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "440101ff-e182-4452-ad99-6492ef694ea2"
       },
       "geometry": {
@@ -6183,7 +6276,7 @@
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 14.08083,
+        "LaisvaIki10": 12.8,
         "SuN1naktine": 24.5135175,
         "BeN1naktine": 10.1135175,
         "INV_galia_visi_90proc": null,
@@ -6193,6 +6286,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.3,
         "laisva_naktine": 35.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "35f2351d-e27f-4967-940a-0bed0face7d0"
       },
       "geometry": {
@@ -6245,12 +6339,12 @@
         "techBE": 42.39,
         "techSU": 115.99,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 66.5,
+        "Apkrovimas": 46.2,
         "PrijungtKaup": 3.6,
         "RezKaup": 0.04,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 3.3796999999999997,
+        "LaisvaIki10": 8.45,
         "SuN1naktine": 26.157233999999953,
         "BeN1naktine": 3.657233999999953,
         "INV_galia_visi_90proc": 72,
@@ -6260,6 +6354,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 47.7052,
         "laisva_naktine": 58.8,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "16474395-ff83-42f8-a3b4-c17b6f6ee976"
       },
       "geometry": {
@@ -6317,7 +6412,7 @@
         "RezKaup": 0.01,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 36.8546,
+        "LaisvaIki10": 36.884,
         "SuN1naktine": 63.8643725,
         "BeN1naktine": 27.864372500000005,
         "INV_galia_visi_90proc": null,
@@ -6327,6 +6422,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 21.3985,
         "laisva_naktine": 35.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "09bc9e74-8eba-49c2-82ad-3150efe30ebd"
       },
       "geometry": {
@@ -6379,12 +6475,12 @@
         "techBE": 3.49,
         "techSU": 0.41,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 49.5,
+        "Apkrovimas": 49.8,
         "PrijungtKaup": 0.05,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 5.24,
-        "LaisvaIki10": 1.91944,
+        "LaisvaIki10": 1.9032,
         "SuN1naktine": 1.9918650000000002,
         "BeN1naktine": 1.9918650000000002,
         "INV_galia_visi_90proc": 9,
@@ -6394,6 +6490,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 5.581899999999999,
         "laisva_naktine": 13.4296,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "029abe87-68d4-4325-a33a-e7b31baf12fb"
       },
       "geometry": {
@@ -6446,12 +6543,12 @@
         "techBE": 12.55,
         "techSU": 100.65,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 0.1,
+        "Apkrovimas": 0,
         "PrijungtKaup": 0,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 3.32,
-        "LaisvaIki10": 5.03165,
+        "LaisvaIki10": 5.04,
         "SuN1naktine": 5.67,
         "BeN1naktine": 5.67,
         "INV_galia_visi_90proc": 9,
@@ -6461,6 +6558,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 20.414459999999995,
         "laisva_naktine": 26.848139999999997,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "15c29a98-c153-4563-8634-48fb911639ad"
       },
       "geometry": {
@@ -6513,12 +6611,12 @@
         "techBE": 12.55,
         "techSU": 100.65,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 10.1,
+        "Apkrovimas": 10,
         "PrijungtKaup": 2.61,
         "RezKaup": 0.02,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 22.385060000000003,
+        "LaisvaIki10": 22.4,
         "SuN1naktine": 45.210592500000004,
         "BeN1naktine": 16.4105925,
         "INV_galia_visi_90proc": null,
@@ -6528,6 +6626,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 20.414459999999995,
         "laisva_naktine": 26.848139999999997,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "85f8feed-e992-4957-b552-4c31a19e90f7"
       },
       "geometry": {
@@ -6585,7 +6684,7 @@
         "RezKaup": 0.02,
         "PastotesKint": "Yra",
         "LaisvaLNG": 3.83,
-        "LaisvaIki10": 39.5312,
+        "LaisvaIki10": 37.12,
         "SuN1naktine": 70.377235,
         "BeN1naktine": 34.377235,
         "INV_galia_visi_90proc": null,
@@ -6595,6 +6694,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.3,
         "laisva_naktine": 35.3,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "14de1575-fa9a-4343-b3e3-03a95ef6c9ca"
       },
       "geometry": {
@@ -6647,12 +6747,12 @@
         "techBE": 26.73,
         "techSU": 69.22,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 1.8,
+        "Apkrovimas": null,
         "PrijungtKaup": 0.12,
         "RezKaup": 14.95,
         "PastotesKint": "Yra",
         "LaisvaLNG": 60.61,
-        "LaisvaIki10": 49.2384,
+        "LaisvaIki10": 50.4,
         "SuN1naktine": 97.1418675,
         "BeN1naktine": 40.4418675,
         "INV_galia_visi_90proc": null,
@@ -6662,6 +6762,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 33.656,
         "laisva_naktine": 34.8,
+        "Spalva_EEKI": "Mėlyna",
         "GlobalID": "bee49d58-4d33-4a00-9471-25e5348ce9de"
       },
       "geometry": {
@@ -6714,12 +6815,12 @@
         "techBE": 42.39,
         "techSU": 115.99,
         "Spalva_vejas": "Žalia",
-        "Apkrovimas": 1.3,
+        "Apkrovimas": null,
         "PrijungtKaup": 0.4,
         "RezKaup": 0.4,
         "PastotesKint": "Yra",
         "LaisvaLNG": null,
-        "LaisvaIki10": 48.8248,
+        "LaisvaIki10": 50.4,
         "SuN1naktine": 102.8224675,
         "BeN1naktine": 46.1224675,
         "INV_galia_visi_90proc": null,
@@ -6729,6 +6830,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 47.7052,
         "laisva_naktine": 58.8,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "8088520f-fa07-435d-b5c0-75ac52281674"
       },
       "geometry": {

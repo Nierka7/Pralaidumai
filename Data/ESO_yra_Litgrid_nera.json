@@ -495,6 +495,15 @@
       "defaultValue": null
     },
     {
+      "name": "Spalva_EEKI",
+      "type": "esriFieldTypeString",
+      "alias": "Spalva_EEKI",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
       "name": "GlobalID",
       "type": "esriFieldTypeGlobalID",
       "alias": "GlobalID",
@@ -565,6 +574,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 2.0415199999999984,
         "laisva_naktine": 42.958999999999996,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "773f4a67-a21b-42d5-8770-1cd5b7e7ea2d"
       },
       "geometry": {
@@ -617,12 +627,12 @@
         "techBE": 3.85,
         "techSU": 43.82,
         "Spalva_vejas": "Mėlyna",
-        "Apkrovimas": null,
+        "Apkrovimas": 0,
         "PrijungtKaup": 0.31,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 0,
-        "LaisvaIki10": 25.6,
+        "LaisvaIki10": 29.0265,
         "SuN1naktine": 68.789985,
         "BeN1naktine": 11.189985,
         "INV_galia_visi_90proc": 80.10000000000001,
@@ -632,6 +642,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 70,
         "laisva_naktine": 70,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "9f103fb0-72c5-4435-af4e-0e98d156bc47"
       },
       "geometry": {
@@ -684,12 +695,12 @@
         "techBE": 5.19,
         "techSU": 2.24,
         "Spalva_vejas": "Mėlyna",
-        "Apkrovimas": 13.4,
+        "Apkrovimas": 13.6,
         "PrijungtKaup": 0.09,
         "RezKaup": 0,
         "PastotesKint": "Yra",
         "LaisvaLNG": 3.47,
-        "LaisvaIki10": 4.195939999999999,
+        "LaisvaIki10": 4.1856,
         "SuN1naktine": 5.1268505,
         "BeN1naktine": 5.1268505,
         "INV_galia_visi_90proc": null,
@@ -699,6 +710,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0.43359999999999843,
         "laisva_naktine": 22.7,
+        "Spalva_EEKI": "Žalia",
         "GlobalID": "a5938efa-b8cb-4d8f-bd20-c3ba9148481d"
       },
       "geometry": {

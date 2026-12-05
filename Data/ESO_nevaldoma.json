@@ -495,6 +495,15 @@
       "defaultValue": null
     },
     {
+      "name": "Spalva_EEKI",
+      "type": "esriFieldTypeString",
+      "alias": "Spalva_EEKI",
+      "sqlType": "sqlTypeOther",
+      "length": 255,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
       "name": "GlobalID",
       "type": "esriFieldTypeGlobalID",
       "alias": "GlobalID",
@@ -550,7 +559,7 @@
         "techBE": 16.46,
         "techSU": 168.76,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 86.7,
+        "Apkrovimas": 85.8,
         "PrijungtKaup": 2.87,
         "RezKaup": 5.4,
         "PastotesKint": "Yra",
@@ -565,6 +574,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 35.3,
         "laisva_naktine": 35.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "0c70f7e4-564e-4d2c-8bb8-057779a5b3b8"
       },
       "geometry": {
@@ -617,7 +627,7 @@
         "techBE": 1.71,
         "techSU": 0,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 151.9,
+        "Apkrovimas": 151,
         "PrijungtKaup": 1.12,
         "RezKaup": 4.9,
         "PastotesKint": "Nėra",
@@ -632,6 +642,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 20,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "e3af4dbb-1669-42d6-9301-0dacaf1387df"
       },
       "geometry": {
@@ -684,7 +695,7 @@
         "techBE": 32.67,
         "techSU": 13.64,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 92.4,
+        "Apkrovimas": 92.3,
         "PrijungtKaup": 0.12,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -699,6 +710,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.140699999999995,
         "laisva_naktine": 51.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "2797be51-e98c-43fc-a6c3-fff399e4b4aa"
       },
       "geometry": {
@@ -766,6 +778,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 13.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "c2ef9ae1-99a5-42c5-9f39-abd3af839ee4"
       },
       "geometry": {
@@ -818,7 +831,7 @@
         "techBE": 5.58,
         "techSU": 0.64,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 98.5,
+        "Apkrovimas": 98.3,
         "PrijungtKaup": 0.46,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -833,6 +846,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 9.6025,
         "laisva_naktine": 39.79874,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "99835818-32a8-4816-9dbc-080d91c8f99d"
       },
       "geometry": {
@@ -885,7 +899,7 @@
         "techBE": 0,
         "techSU": 0,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 158.4,
+        "Apkrovimas": 158.3,
         "PrijungtKaup": 0.08,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -900,6 +914,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.306,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "62085223-93a4-443a-b133-916cee94c66b"
       },
       "geometry": {
@@ -952,7 +967,7 @@
         "techBE": 0,
         "techSU": 0,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 70.9,
+        "Apkrovimas": 69.4,
         "PrijungtKaup": 0.15,
         "RezKaup": 4,
         "PastotesKint": "Yra",
@@ -967,6 +982,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.79175,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "cb881e72-963a-4b07-853a-a7c374e40943"
       },
       "geometry": {
@@ -1019,7 +1035,7 @@
         "techBE": 5.58,
         "techSU": 0.64,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 96.8,
+        "Apkrovimas": 84.9,
         "PrijungtKaup": 1.88,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -1034,6 +1050,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 9.6025,
         "laisva_naktine": 39.79874,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "824a5d57-b79b-4599-94e8-4f28e61e9e25"
       },
       "geometry": {
@@ -1086,7 +1103,7 @@
         "techBE": 5.86,
         "techSU": 18.66,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 72.2,
+        "Apkrovimas": 93.7,
         "PrijungtKaup": 0.03,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -1101,6 +1118,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "cce5ed55-0fc1-4335-a246-f59422ae8332"
       },
       "geometry": {
@@ -1168,6 +1186,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "3884d42f-9558-4355-ae1d-5afc015e6c86"
       },
       "geometry": {
@@ -1220,7 +1239,7 @@
         "techBE": 5.86,
         "techSU": 18.66,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 18.3,
+        "Apkrovimas": 17.4,
         "PrijungtKaup": 0.09,
         "RezKaup": 10,
         "PastotesKint": "Nėra",
@@ -1235,6 +1254,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "0216474d-bd3d-48cd-aaa2-53f7e2a6319a"
       },
       "geometry": {
@@ -1302,6 +1322,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 7.0565999999999995,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "b4a05461-7bc4-4f7e-9801-a35c0d8e9ee5"
       },
       "geometry": {
@@ -1369,6 +1390,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 7.790400000000002,
         "laisva_naktine": 27.15471,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "8a0972b2-0e45-4476-8895-79b25c5b1649"
       },
       "geometry": {
@@ -1421,7 +1443,7 @@
         "techBE": 12.63,
         "techSU": 0.98,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 113,
+        "Apkrovimas": 59.2,
         "PrijungtKaup": 0.17,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -1436,6 +1458,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 6.928199999999999,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "dcd362c9-bcda-48d5-879e-d9049dab9662"
       },
       "geometry": {
@@ -1488,7 +1511,7 @@
         "techBE": 10.67,
         "techSU": 7.68,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 172.7,
+        "Apkrovimas": 103.2,
         "PrijungtKaup": 1.27,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -1503,6 +1526,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 7.790400000000002,
         "laisva_naktine": 27.15471,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "f81bb215-4ae4-42c2-8636-01d6ae17a4a3"
       },
       "geometry": {
@@ -1555,7 +1579,7 @@
         "techBE": 46.99,
         "techSU": 261.52,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 80.8,
+        "Apkrovimas": 80,
         "PrijungtKaup": 2.83,
         "RezKaup": 0.1,
         "PastotesKint": "Yra",
@@ -1570,6 +1594,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "2e270071-d8e3-4636-a8b3-90dc3cc37c7c"
       },
       "geometry": {
@@ -1622,7 +1647,7 @@
         "techBE": 7.97,
         "techSU": 42.69,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 17.7,
+        "Apkrovimas": 24.1,
         "PrijungtKaup": 2.09,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -1637,6 +1662,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 0.5007999999999981,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "11517c67-c8a2-46b5-a098-3d847072c24c"
       },
       "geometry": {
@@ -1689,7 +1715,7 @@
         "techBE": 7.97,
         "techSU": 42.69,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 170.2,
+        "Apkrovimas": 171.5,
         "PrijungtKaup": 0.13,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -1704,6 +1730,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 0.5007999999999981,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "4283c8b1-50d8-4f6c-aa03-070f6f4dbe61"
       },
       "geometry": {
@@ -1756,7 +1783,7 @@
         "techBE": 1.71,
         "techSU": 0,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 70.8,
+        "Apkrovimas": 69.9,
         "PrijungtKaup": 7.11,
         "RezKaup": 0,
         "PastotesKint": "Nėra",
@@ -1771,6 +1798,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 20,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "011009b4-6f50-494b-baa1-f8087a61bd45"
       },
       "geometry": {
@@ -1823,7 +1851,7 @@
         "techBE": 32.67,
         "techSU": 13.64,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 919.2,
+        "Apkrovimas": 84.5,
         "PrijungtKaup": 0.1,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -1838,6 +1866,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.140699999999995,
         "laisva_naktine": 51.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "a2716d94-59c5-41f9-b87d-784b88a813b8"
       },
       "geometry": {
@@ -1905,6 +1934,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 21.0551,
         "laisva_naktine": 34.1843,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "ecea94d2-5704-4ca7-b604-6688bf4b3832"
       },
       "geometry": {
@@ -1957,7 +1987,7 @@
         "techBE": 0.42,
         "techSU": 0.18,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 81.9,
+        "Apkrovimas": 82,
         "PrijungtKaup": 0.05,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -1972,6 +2002,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 22,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "2e5f286f-9fab-4435-8887-17ceb697a0ab"
       },
       "geometry": {
@@ -2024,7 +2055,7 @@
         "techBE": 6.38,
         "techSU": 17.99,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 105.1,
+        "Apkrovimas": 96.6,
         "PrijungtKaup": 0.27,
         "RezKaup": 4.17,
         "PastotesKint": "Nėra",
@@ -2039,6 +2070,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 3.5,
         "laisva_naktine": 15.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "782aded2-15ab-42f1-bd0f-aa7b3e8d6c6b"
       },
       "geometry": {
@@ -2091,7 +2123,7 @@
         "techBE": 14.91,
         "techSU": 56.23,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 130,
+        "Apkrovimas": 81.9,
         "PrijungtKaup": 0.09,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -2106,6 +2138,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 7.0565999999999995,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "8a5d4ec0-6a67-47cc-a7d7-be62885a1744"
       },
       "geometry": {
@@ -2158,7 +2191,7 @@
         "techBE": 5.47,
         "techSU": 15.96,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 83.7,
+        "Apkrovimas": 85.5,
         "PrijungtKaup": 0.07,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -2173,6 +2206,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 9.257450000000002,
         "laisva_naktine": 15.064500000000002,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "f37a71b9-cc2d-4b0b-a6c6-db50c2438d19"
       },
       "geometry": {
@@ -2225,12 +2259,12 @@
         "techBE": 12.14,
         "techSU": 1.81,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 77.6,
+        "Apkrovimas": 80.3,
         "PrijungtKaup": 0.63,
         "RezKaup": 15,
         "PastotesKint": "Yra",
         "LaisvaLNG": 16.68,
-        "LaisvaIki10": 0.59426,
+        "LaisvaIki10": 0,
         "SuN1naktine": 14.274335500000003,
         "BeN1naktine": 0,
         "INV_galia_visi_90proc": null,
@@ -2240,6 +2274,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 37.327749999999995,
         "laisva_naktine": 57.4,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "4f24966c-4cdf-458a-92e5-9a04555cc122"
       },
       "geometry": {
@@ -2292,7 +2327,7 @@
         "techBE": 25.31,
         "techSU": 46.94,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 17.8,
+        "Apkrovimas": 27.9,
         "PrijungtKaup": 0.15,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -2307,6 +2342,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 21.6,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "59499367-322f-461c-a3cf-9058b0a25a78"
       },
       "geometry": {
@@ -2359,7 +2395,7 @@
         "techBE": 1.12,
         "techSU": 0.13,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 118.2,
+        "Apkrovimas": 87.9,
         "PrijungtKaup": 0.58,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -2374,6 +2410,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 13.1615,
         "laisva_naktine": 18.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "fc4c71f1-6dec-475c-95d9-08c1a4eb594b"
       },
       "geometry": {
@@ -2426,7 +2463,7 @@
         "techBE": 5.86,
         "techSU": 18.66,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 164,
+        "Apkrovimas": 118.3,
         "PrijungtKaup": 0.02,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -2441,6 +2478,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "dbb37f2a-14bf-45a0-8067-6ee12f230651"
       },
       "geometry": {
@@ -2493,7 +2531,7 @@
         "techBE": 3.97,
         "techSU": 0.44,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 80.7,
+        "Apkrovimas": 80.3,
         "PrijungtKaup": 1.06,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -2508,6 +2546,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 24.5,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "1529f2e0-c021-4e08-aaf9-7c6d996ee321"
       },
       "geometry": {
@@ -2575,6 +2614,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 7.790400000000002,
         "laisva_naktine": 27.15471,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "31288a27-c994-462d-9f57-4405a23db92b"
       },
       "geometry": {
@@ -2642,6 +2682,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0.43359999999999843,
         "laisva_naktine": 22.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "3744fbb1-a62c-4799-8134-a576879fefab"
       },
       "geometry": {
@@ -2709,6 +2750,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 21.6,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "339c53e8-d234-41cd-b476-94b2ddb03554"
       },
       "geometry": {
@@ -2761,7 +2803,7 @@
         "techBE": 7.97,
         "techSU": 42.69,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 81.8,
+        "Apkrovimas": 82.3,
         "PrijungtKaup": 0.08,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -2776,6 +2818,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 0.5007999999999981,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "7561f4c6-46eb-4fd2-a9fc-4b3463e3bba7"
       },
       "geometry": {
@@ -2828,7 +2871,7 @@
         "techBE": 12.31,
         "techSU": 2.43,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 101.5,
+        "Apkrovimas": 99.9,
         "PrijungtKaup": 0.5,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -2843,6 +2886,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 24.24855,
         "laisva_naktine": 36.2,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "4476c53d-bed5-4200-8174-d09d19254c29"
       },
       "geometry": {
@@ -2910,6 +2954,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 9.6025,
         "laisva_naktine": 39.79874,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "1138fd52-88ee-4e48-9ba5-78084326584e"
       },
       "geometry": {
@@ -2962,7 +3007,7 @@
         "techBE": 7.97,
         "techSU": 42.69,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 25.9,
+        "Apkrovimas": 15.6,
         "PrijungtKaup": 0.89,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -2977,6 +3022,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 0.5007999999999981,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "4b6b6f5a-d6a5-4899-80c9-51f04f13feff"
       },
       "geometry": {
@@ -3029,7 +3075,7 @@
         "techBE": 7.97,
         "techSU": 42.69,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 76.4,
+        "Apkrovimas": 76.3,
         "PrijungtKaup": 0.1,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -3044,6 +3090,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 0.5007999999999981,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "4b6c1d2f-cb53-43e5-bdb9-22ec6928cb6f"
       },
       "geometry": {
@@ -3096,7 +3143,7 @@
         "techBE": 0,
         "techSU": 0,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 85.1,
+        "Apkrovimas": 66.4,
         "PrijungtKaup": 0.13,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -3111,6 +3158,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.306,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "779a3fb3-f7b3-471c-a2a5-4bf2137cddaa"
       },
       "geometry": {
@@ -3163,7 +3211,7 @@
         "techBE": 8.71,
         "techSU": 89.12,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 68.4,
+        "Apkrovimas": 50.1,
         "PrijungtKaup": 2.2,
         "RezKaup": 1.2,
         "PastotesKint": "Nėra",
@@ -3178,6 +3226,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "077ddda9-d3f0-4364-9d81-43eb5c6b32fe"
       },
       "geometry": {
@@ -3230,7 +3279,7 @@
         "techBE": 25.31,
         "techSU": 46.94,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 29.9,
+        "Apkrovimas": 29.6,
         "PrijungtKaup": 0.24,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -3245,6 +3294,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 21.6,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "fb917825-45a7-433e-a8b6-3ba1317dc011"
       },
       "geometry": {
@@ -3312,6 +3362,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 12.64375,
         "laisva_naktine": 18.91575,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "2c85f8e9-c5ce-4b66-a2bc-2fe454eb6314"
       },
       "geometry": {
@@ -3364,7 +3415,7 @@
         "techBE": 25.11,
         "techSU": 13.74,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 153.3,
+        "Apkrovimas": 126.6,
         "PrijungtKaup": 0.29,
         "RezKaup": 22.39,
         "PastotesKint": "Nėra",
@@ -3379,6 +3430,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 43.9754,
         "laisva_naktine": 63.379,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "b25c516c-b1b4-4820-b8a5-6f1ae8b89d97"
       },
       "geometry": {
@@ -3431,7 +3483,7 @@
         "techBE": 8.71,
         "techSU": 89.12,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 75.7,
+        "Apkrovimas": 75.8,
         "PrijungtKaup": 0.03,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -3446,6 +3498,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "b3a500cc-5584-48da-be2e-0bf656844a46"
       },
       "geometry": {
@@ -3498,7 +3551,7 @@
         "techBE": 9.62,
         "techSU": 24.86,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 104.1,
+        "Apkrovimas": 103.9,
         "PrijungtKaup": 0.79,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -3513,6 +3566,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0.1454999999999984,
         "laisva_naktine": 41.5,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "40bfcfbb-bf7a-4d0f-baa9-8b63bfc12d72"
       },
       "geometry": {
@@ -3565,7 +3619,7 @@
         "techBE": 8.71,
         "techSU": 89.12,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 10,
+        "Apkrovimas": 9.8,
         "PrijungtKaup": 0.13,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -3580,6 +3634,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "51682a49-6c81-4cf9-b08b-e99be8832a3a"
       },
       "geometry": {
@@ -3647,6 +3702,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 20.8,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "35af38ae-1da4-49fd-bcc0-fe8a3fb17c74"
       },
       "geometry": {
@@ -3714,6 +3770,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 20.8,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "bb914622-96c9-41a8-ac4f-e3e9e0105f45"
       },
       "geometry": {
@@ -3766,7 +3823,7 @@
         "techBE": 5.61,
         "techSU": 26.02,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 15.7,
+        "Apkrovimas": 14.4,
         "PrijungtKaup": 0.9,
         "RezKaup": 0.03,
         "PastotesKint": "Yra",
@@ -3781,6 +3838,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.5234,
         "laisva_naktine": 15.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "7784d645-9b1a-441e-b1ca-69ce3498e931"
       },
       "geometry": {
@@ -3833,7 +3891,7 @@
         "techBE": 16.25,
         "techSU": 52.32,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 100.4,
+        "Apkrovimas": 62.4,
         "PrijungtKaup": 0.83,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -3848,6 +3906,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 20.8,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "53a67e0e-c2ea-4763-be66-827ada21b9b4"
       },
       "geometry": {
@@ -3915,6 +3974,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "71938b57-b203-41ee-a45d-dcd541888405"
       },
       "geometry": {
@@ -3982,6 +4042,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 7.0565999999999995,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "8016da6a-7b23-45be-be4d-1f82a1d9594b"
       },
       "geometry": {
@@ -4034,7 +4095,7 @@
         "techBE": 46.99,
         "techSU": 261.52,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 59.5,
+        "Apkrovimas": 59.3,
         "PrijungtKaup": 1.46,
         "RezKaup": 3.4,
         "PastotesKint": "Nėra",
@@ -4049,6 +4110,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 14.813249999999996,
         "laisva_naktine": 72.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "5d2c55f6-cb35-49aa-8087-51a71c086488"
       },
       "geometry": {
@@ -4101,7 +4163,7 @@
         "techBE": 14.91,
         "techSU": 56.23,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 61.3,
+        "Apkrovimas": 60.8,
         "PrijungtKaup": 0.47,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -4116,6 +4178,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 7.0565999999999995,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "abb666b2-344f-4fd8-9903-5c5bc8a85a7d"
       },
       "geometry": {
@@ -4168,7 +4231,7 @@
         "techBE": 0.42,
         "techSU": 0.18,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 140.4,
+        "Apkrovimas": 94.2,
         "PrijungtKaup": 1.37,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -4183,6 +4246,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 22,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "404b49e7-a7c6-4255-9749-93da37dff906"
       },
       "geometry": {
@@ -4235,7 +4299,7 @@
         "techBE": 3.23,
         "techSU": 1.67,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 91.8,
+        "Apkrovimas": 145.5,
         "PrijungtKaup": 0.69,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -4250,6 +4314,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 13.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "9dab7b91-5718-466d-ba2f-7ec8e088acad"
       },
       "geometry": {
@@ -4302,7 +4367,7 @@
         "techBE": 16.25,
         "techSU": 52.32,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 26.8,
+        "Apkrovimas": 15.7,
         "PrijungtKaup": 4.1,
         "RezKaup": 1,
         "PastotesKint": "Nėra",
@@ -4317,6 +4382,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 20.8,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "580569a5-1056-4e73-a78d-726373a69400"
       },
       "geometry": {
@@ -4384,6 +4450,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 9.6025,
         "laisva_naktine": 39.79874,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "4d00c4a0-a8b5-4932-a781-b311b33da641"
       },
       "geometry": {
@@ -4436,7 +4503,7 @@
         "techBE": 16.87,
         "techSU": 41.49,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 86.9,
+        "Apkrovimas": 87,
         "PrijungtKaup": 2.53,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -4451,6 +4518,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 21.3985,
         "laisva_naktine": 35.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "e42a0baa-96fa-4a57-9338-9897dbd7a918"
       },
       "geometry": {
@@ -4518,6 +4586,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 14.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "444216f0-9b39-4d7f-a691-edb3c5371b0f"
       },
       "geometry": {
@@ -4585,6 +4654,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "dc446779-efed-4a98-b1db-0de1410602b6"
       },
       "geometry": {
@@ -4637,7 +4707,7 @@
         "techBE": 0,
         "techSU": 0,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 18.8,
+        "Apkrovimas": 18.7,
         "PrijungtKaup": 0.42,
         "RezKaup": 0,
         "PastotesKint": "Nėra",
@@ -4652,6 +4722,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 14.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "34bbd267-57cb-4ef1-afd7-07bc3cc1ea48"
       },
       "geometry": {
@@ -4704,7 +4775,7 @@
         "techBE": 7.97,
         "techSU": 42.69,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 186.4,
+        "Apkrovimas": 166.1,
         "PrijungtKaup": 0.49,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -4719,6 +4790,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 0.5007999999999981,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "e6b1ba88-ec0f-41aa-ba4d-5192a051a815"
       },
       "geometry": {
@@ -4771,7 +4843,7 @@
         "techBE": 25.31,
         "techSU": 46.94,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 46.1,
+        "Apkrovimas": 46.2,
         "PrijungtKaup": 2.19,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -4786,6 +4858,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 21.6,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "98b8eb97-cd32-41bf-a60c-46ce52b324e2"
       },
       "geometry": {
@@ -4853,6 +4926,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 2.404679999999999,
         "laisva_naktine": 13,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "78da512b-657f-4e66-b13e-6e2e34f16869"
       },
       "geometry": {
@@ -4920,6 +4994,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 7.0565999999999995,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "810bfb1e-ff27-4af5-96e9-af42551e4dd6"
       },
       "geometry": {
@@ -4972,7 +5047,7 @@
         "techBE": 9.62,
         "techSU": 24.86,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 89.2,
+        "Apkrovimas": 85.4,
         "PrijungtKaup": 0.32,
         "RezKaup": 0,
         "PastotesKint": "Nėra",
@@ -4987,6 +5062,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0.1454999999999984,
         "laisva_naktine": 41.5,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "53e4b628-c089-4b60-9e98-8310f2e84104"
       },
       "geometry": {
@@ -5039,7 +5115,7 @@
         "techBE": 3.23,
         "techSU": 1.67,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 223.5,
+        "Apkrovimas": 136.8,
         "PrijungtKaup": 0.14,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -5054,6 +5130,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 13.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "1d8ea3df-76fc-40e3-ac4c-0eda3ce5813b"
       },
       "geometry": {
@@ -5106,7 +5183,7 @@
         "techBE": 8.71,
         "techSU": 89.12,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 106.4,
+        "Apkrovimas": 106.3,
         "PrijungtKaup": 0.16,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -5121,6 +5198,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "741375bd-fd3e-42bf-a16d-4c5910068da4"
       },
       "geometry": {
@@ -5173,7 +5251,7 @@
         "techBE": 0,
         "techSU": 0,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 65.3,
+        "Apkrovimas": 65.4,
         "PrijungtKaup": 0.81,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -5188,6 +5266,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.306,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "5a969931-5d18-47cc-bd72-d9ba5b766b3c"
       },
       "geometry": {
@@ -5255,6 +5334,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 20,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "9ff88d98-585f-4c79-a5cb-3e609d379e48"
       },
       "geometry": {
@@ -5307,7 +5387,7 @@
         "techBE": 14.91,
         "techSU": 56.23,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 122.5,
+        "Apkrovimas": 88.3,
         "PrijungtKaup": 1.3,
         "RezKaup": 0.1,
         "PastotesKint": "Yra",
@@ -5322,6 +5402,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 7.0565999999999995,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "4247f664-5e1b-4399-9455-5c5d9c408d94"
       },
       "geometry": {
@@ -5374,7 +5455,7 @@
         "techBE": 16.25,
         "techSU": 52.32,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": null,
+        "Apkrovimas": 36.2,
         "PrijungtKaup": 0.87,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -5389,6 +5470,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 20.8,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "66ee20fc-7c30-49f6-9b4e-4a49ce7af54d"
       },
       "geometry": {
@@ -5441,7 +5523,7 @@
         "techBE": 14.91,
         "techSU": 56.23,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 62.3,
+        "Apkrovimas": 46.4,
         "PrijungtKaup": 0,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -5456,6 +5538,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 7.0565999999999995,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "f3af0a0e-a4ea-4dba-9dc5-843405b732d2"
       },
       "geometry": {
@@ -5508,7 +5591,7 @@
         "techBE": 5.86,
         "techSU": 18.66,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 2.1,
+        "Apkrovimas": 2.2,
         "PrijungtKaup": 0,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -5523,6 +5606,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "2ba0b7b8-ba3c-4e20-851f-25354fe9f43d"
       },
       "geometry": {
@@ -5590,6 +5674,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 20.8,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "c3ead4fe-0f00-40e3-a88c-c04a990656df"
       },
       "geometry": {
@@ -5642,7 +5727,7 @@
         "techBE": 8.71,
         "techSU": 89.12,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 136.8,
+        "Apkrovimas": 135.7,
         "PrijungtKaup": 0.18,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -5657,6 +5742,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "65bd7c6d-054f-4000-945c-1dc7276d84c0"
       },
       "geometry": {
@@ -5709,7 +5795,7 @@
         "techBE": 7.97,
         "techSU": 42.69,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 13.5,
+        "Apkrovimas": 13.6,
         "PrijungtKaup": 0.66,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -5724,6 +5810,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 0.5007999999999981,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "6b607490-a0b6-4f6d-9090-767a612e128a"
       },
       "geometry": {
@@ -5791,6 +5878,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 6.928199999999999,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "cef43554-c445-4c03-aefb-05643e83a91f"
       },
       "geometry": {
@@ -5858,6 +5946,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 6.928199999999999,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "c6bf2c90-b57b-47b5-a55a-c262994721d7"
       },
       "geometry": {
@@ -5925,6 +6014,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 17.65982,
         "laisva_naktine": 49,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "de36c07a-9cdb-4248-aab8-cf04178ae624"
       },
       "geometry": {
@@ -5977,7 +6067,7 @@
         "techBE": 8.71,
         "techSU": 89.12,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 21.3,
+        "Apkrovimas": 20.9,
         "PrijungtKaup": 1.74,
         "RezKaup": 0.25,
         "PastotesKint": "Yra",
@@ -5992,6 +6082,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "5f2e1282-1bf4-4fc9-bc04-ca40900c553b"
       },
       "geometry": {
@@ -6059,6 +6150,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0.43359999999999843,
         "laisva_naktine": 22.7,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "d352c8e5-5ed6-4f81-bdab-72f55ce01105"
       },
       "geometry": {
@@ -6111,7 +6203,7 @@
         "techBE": 0.24,
         "techSU": 14.11,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 96.3,
+        "Apkrovimas": 65.6,
         "PrijungtKaup": 1.09,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -6126,6 +6218,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 14.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "cbccc917-f451-4184-94f0-d9abc799ca03"
       },
       "geometry": {
@@ -6178,7 +6271,7 @@
         "techBE": 14.91,
         "techSU": 56.23,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 50,
+        "Apkrovimas": 41.7,
         "PrijungtKaup": 0.1,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -6193,6 +6286,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 7.0565999999999995,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "8b0797a8-7080-450c-9a19-b7bf63a5e8a3"
       },
       "geometry": {
@@ -6245,7 +6339,7 @@
         "techBE": 8.71,
         "techSU": 89.12,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 83.2,
+        "Apkrovimas": 81.7,
         "PrijungtKaup": 0.07,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -6260,6 +6354,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "36790b6e-5090-4ad3-a839-618691cd8ed9"
       },
       "geometry": {
@@ -6312,7 +6407,7 @@
         "techBE": 0,
         "techSU": 0,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 48.2,
+        "Apkrovimas": 41.1,
         "PrijungtKaup": 0.09,
         "RezKaup": 0.01,
         "PastotesKint": "Yra",
@@ -6327,6 +6422,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.79175,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "c5ada379-8385-46fe-9438-01db89c258b0"
       },
       "geometry": {
@@ -6394,6 +6490,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "a2468358-213b-4239-87c0-9ba583eef786"
       },
       "geometry": {
@@ -6446,7 +6543,7 @@
         "techBE": 8.71,
         "techSU": 89.12,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 60.6,
+        "Apkrovimas": 52.3,
         "PrijungtKaup": 1.14,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -6461,6 +6558,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 5.3,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "5c7d0ec9-b28b-46af-a564-361839d63830"
       },
       "geometry": {
@@ -6513,7 +6611,7 @@
         "techBE": 25.31,
         "techSU": 46.94,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 56.6,
+        "Apkrovimas": 56.2,
         "PrijungtKaup": 2.13,
         "RezKaup": 1,
         "PastotesKint": "Yra",
@@ -6528,6 +6626,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 21.6,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "4ac4a6ed-693b-4024-b43d-d953cbd1c62e"
       },
       "geometry": {
@@ -6595,6 +6694,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 0.5007999999999981,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "fd184d34-b4ec-4512-8526-01d6416a7900"
       },
       "geometry": {
@@ -6662,6 +6762,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.4,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "809c626c-688f-42bf-854c-577c633cff52"
       },
       "geometry": {
@@ -6714,7 +6815,7 @@
         "techBE": 6.93,
         "techSU": 33.55,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 99.6,
+        "Apkrovimas": 143.6,
         "PrijungtKaup": 0.71,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -6729,6 +6830,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 8.4,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "23938288-bf7b-49f9-b32f-bb49cba3a11b"
       },
       "geometry": {
@@ -6796,6 +6898,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 24.5,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "d6d664df-245b-42e5-9ad9-113e26d391a8"
       },
       "geometry": {
@@ -6848,7 +6951,7 @@
         "techBE": 25.31,
         "techSU": 46.94,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 117.5,
+        "Apkrovimas": 93.8,
         "PrijungtKaup": 0.4,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -6863,6 +6966,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 21.6,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "c3a252e5-0be5-4fba-a875-361d5322e7ff"
       },
       "geometry": {
@@ -6930,6 +7034,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 21.6,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "5a897899-20c1-4ebe-a568-5cf0cac7596c"
       },
       "geometry": {
@@ -6982,7 +7087,7 @@
         "techBE": 7.97,
         "techSU": 42.69,
         "Spalva_vejas": "Uždarytas_ruožas",
-        "Apkrovimas": 1.3,
+        "Apkrovimas": 1.1,
         "PrijungtKaup": 0.01,
         "RezKaup": 0,
         "PastotesKint": "Yra",
@@ -6997,6 +7102,7 @@
         "INV_pastabos": null,
         "laisva_dienine": 0,
         "laisva_naktine": 0.5007999999999981,
+        "Spalva_EEKI": "Uždarytas_ruožas",
         "GlobalID": "b6841c0d-970d-4d96-9a9d-6f2661b34baa"
       },
       "geometry": {
