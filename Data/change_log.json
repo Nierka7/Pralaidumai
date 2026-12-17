@@ -1,137 +1,16 @@
 {
-  "last_update": "2026-12-16T15:25:07.294Z",
+  "last_update": "2026-12-17T10:58:51.367Z",
   "changes": [
     {
       "type": "changed",
-      "name": "Kriukai T-2",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_EKĮ_viršbalansinė",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Saločiai T-1",
+      "name": "Kryžkalnis T-1",
       "voltage": "35 kV",
       "layer": "35 kV VE ESO",
       "file": "35 kV.json",
       "field": "Laisva_galia_35110_surib",
-      "old_value": 2.64,
-      "new_value": 2.63,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Lauksodis T-1",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_EKĮ_viršbalansinė",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Lauksodis T-2",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_EKĮ_viršbalansinė",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Namišiai T-1",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_35110_surib",
-      "old_value": 2.64,
-      "new_value": 2.63,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Biržai T-2",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_35110_surib",
-      "old_value": 2.39,
-      "new_value": 2.38,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Papilė T-2",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_EKĮ_viršbalansinė",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Jankūnai T-1",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_EKĮ_viršbalansinė",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Pašvitinys T-1",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_EKĮ_viršbalansinė",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Kraštai T-1",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_35110_surib",
-      "old_value": 2.64,
-      "new_value": 2.63,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Betygala T-2",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_35110_surib",
-      "old_value": 2.78,
-      "new_value": 2.79,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Betygala T-2",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "TPlanksti_laisvaN1",
-      "old_value": 3.28,
-      "new_value": 3.29,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 3.27,
+      "new_value": 3.26,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -140,42 +19,9 @@
       "layer": "35 kV VE ESO",
       "file": "35 kV.json",
       "field": "Laisva_galia_35110_surib",
-      "old_value": 5.24,
-      "new_value": 5.03,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Lekėčiai T-1",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "Laisva_galia_35110_surib",
-      "old_value": 1.04,
-      "new_value": 1.03,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Lekėčiai T-1",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "TPlanksti_laisvaN1",
-      "old_value": 2.18,
-      "new_value": 2.17,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Kulautuva T-2",
-      "voltage": "35 kV",
-      "layer": "35 kV VE ESO",
-      "file": "35 kV.json",
-      "field": "TPlanksti_laisvaN1",
-      "old_value": 3.69,
-      "new_value": 3.7,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 5.03,
+      "new_value": 5.02,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -183,10 +29,10 @@
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 58.550735,
-      "new_value": 58.548735,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "field": "LaisvaSUN1",
+      "old_value": 47.24,
+      "new_value": 47.23,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -195,86 +41,20 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaSUN1",
-      "old_value": 9.09,
-      "new_value": 9.07,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 9.07,
+      "new_value": 9.06,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Aleksotas",
+      "name": "Amaliai",
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 25.03083349999998,
-      "new_value": 25.008333499999978,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Baltupis",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 54.74,
-      "new_value": 54.72,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Baltupis",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 62.131670000000014,
-      "new_value": 62.125670000000014,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Centras 110",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 69.85,
-      "new_value": 69.86,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Centras 110",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 70.811585,
-      "new_value": 70.816585,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Drobė",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 24.6,
-      "new_value": 24.59,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Drobė",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 26.4727425,
-      "new_value": 26.4677425,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 55.984385,
+      "new_value": 55.979385,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -283,9 +63,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaSUN1",
-      "old_value": 35.4,
-      "new_value": 35.38,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 35.38,
+      "new_value": 35.39,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -294,20 +74,20 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 50.683184,
-      "new_value": 50.668734,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 50.668734,
+      "new_value": 50.669734000000005,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Grigiškės",
+      "name": "Ekranas",
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 40.8018355,
-      "new_value": 40.7998355,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "field": "LaisvaSUN1",
+      "old_value": 19.41,
+      "new_value": 19.4,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -316,20 +96,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaEEKI",
-      "old_value": 26.03,
-      "new_value": 26.02,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Gruzdžiai",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaEEKI",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 26.02,
+      "new_value": 26.01,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -338,141 +107,53 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaEEKI",
-      "old_value": 26.03,
-      "new_value": 26.02,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 26.02,
+      "new_value": 26.01,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Jakai",
+      "name": "Jučiai",
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaSUN1",
-      "old_value": 13.22,
-      "new_value": 13.21,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 4.71,
+      "new_value": 4.69,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Jakai",
+      "name": "Jučiai",
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 28.232612500000002,
-      "new_value": 28.227612500000003,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 5.127685,
+      "new_value": 5.113685,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Jonava",
+      "name": "Laukuva",
+      "voltage": "110 kV",
+      "layer": "110 kV — ESO laisva yra, Litgrid yra",
+      "file": "ESO_yra_Litgrid_yra.json",
+      "field": "SuN1naktine",
+      "old_value": 4.5864125,
+      "new_value": 4.5814125,
+      "timestamp": "2026-12-17T10:58:51.367Z"
+    },
+    {
+      "type": "changed",
+      "name": "Lentvaris",
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaSUN1",
-      "old_value": 25.34,
-      "new_value": 25.35,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Jonava",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 30.09903749999999,
-      "new_value": 30.10253749999999,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Joniškis",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 7.74,
-      "new_value": 7.73,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Joniškis",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 15.550002500000003,
-      "new_value": 15.545002500000002,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Joniškis",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaEEKI",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Kartena",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaEEKI",
-      "old_value": 0.95,
-      "new_value": 0.94,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Ketus",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 36.87,
-      "new_value": 36.86,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Ketus",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 40.3688605,
-      "new_value": 40.3638605,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Kinostudija",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 24.5,
-      "new_value": 24.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Kinostudija",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 33.141004999999986,
-      "new_value": 33.13706999999999,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 17.87,
+      "new_value": 17.86,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -481,9 +162,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 29.5411705,
-      "new_value": 29.5351705,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 29.5351705,
+      "new_value": 29.530170499999997,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -492,9 +173,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaEEKI",
-      "old_value": 26.03,
-      "new_value": 26.02,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 26.02,
+      "new_value": 26.01,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -502,87 +183,10 @@
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaEEKI",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Migla",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 3.01,
-      "new_value": 3,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Migla",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 14.847285500000005,
-      "new_value": 14.842285500000006,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Naujoji Akmenė",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 54.038696000000016,
-      "new_value": 54.03819600000002,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Naujoji Akmenė",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaEEKI",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Noreikiškės",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 1.92,
-      "new_value": 1.89,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Noreikiškės",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 13.869843499999979,
-      "new_value": 13.850008499999976,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Oda",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaEEKI",
-      "old_value": 0.95,
-      "new_value": 0.94,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 4.572545,
+      "new_value": 4.571545,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -590,87 +194,10 @@
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 51.92985850000001,
-      "new_value": 51.92810850000001,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Palanga",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaSUN1",
-      "old_value": 24.62,
-      "new_value": 24.63,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Palanga",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 32.71142300000001,
-      "new_value": 32.70697300000001,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Pasvalys",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 2.64,
-      "new_value": 2.63,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Pasvalys",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 9.704805,
-      "new_value": 9.695304999999998,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Plungė",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 8.06,
-      "new_value": 8.05,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Plungė",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 12.056571000000005,
-      "new_value": 12.052071000000005,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Plungė",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaEEKI",
-      "old_value": 0.95,
-      "new_value": 0.94,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 46.3,
+      "new_value": 46.29,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -679,31 +206,20 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaSUN1",
-      "old_value": 5.24,
-      "new_value": 5.03,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 5.03,
+      "new_value": 5.02,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Raseiniai",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 17.583868000000013,
-      "new_value": 17.46500800000001,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Rudamina",
+      "name": "Rokiškis",
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaSUN1",
-      "old_value": 17.57,
-      "new_value": 17.84,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 15.36,
+      "new_value": 15.35,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -712,53 +228,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 30.289198500000012,
-      "new_value": 30.414198500000012,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Šalčininkai",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 21.49,
-      "new_value": 21.47,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Šalčininkai",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 24.8606375,
-      "new_value": 24.8507075,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Sendvaris",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 17.81,
-      "new_value": 17.78,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Sendvaris",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 25.613289999999978,
-      "new_value": 25.59728999999998,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 30.414198500000012,
+      "new_value": 30.42071100000001,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -767,9 +239,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaSUN1",
-      "old_value": 20.72,
-      "new_value": 17.92,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 17.92,
+      "new_value": 17.9,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -778,42 +250,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 43.29737949999996,
-      "new_value": 40.39037949999996,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Šilkas",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 23.32,
-      "new_value": 23.3,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Šilkas",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 25.7716275,
-      "new_value": 25.761627500000003,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Stiklas",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 36.53,
-      "new_value": 36.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 40.39037949999996,
+      "new_value": 40.38637949999996,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -822,31 +261,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 51.53551000000001,
-      "new_value": 51.52551000000001,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Švenčionėliai",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 25.08,
-      "new_value": 25.07,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Švenčionėliai",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 26.8004,
-      "new_value": 26.797900000000002,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 51.52551000000001,
+      "new_value": 51.52451000000001,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -855,42 +272,42 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaSUN1",
-      "old_value": 5.29,
-      "new_value": 5.3,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 5.3,
+      "new_value": 5.29,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Šventoji",
+      "name": "VE-2",
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 8.150327500000001,
-      "new_value": 8.152327500000002,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 46.81126850000001,
+      "new_value": 46.796308500000016,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Uostas",
+      "name": "Venta",
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaEEKI",
-      "old_value": 0.95,
-      "new_value": 0.94,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "field": "LaisvaSUN1",
+      "old_value": 14.67,
+      "new_value": 14.66,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Velžys",
+      "name": "Vidiškiai",
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 16.520765499999996,
-      "new_value": 16.510990499999995,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "field": "LaisvaSUN1",
+      "old_value": 4.03,
+      "new_value": 4.02,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -899,9 +316,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 4.81365,
-      "new_value": 4.81395,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 4.81395,
+      "new_value": 4.81895,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -910,9 +327,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "LaisvaSUN1",
-      "old_value": 33.59,
-      "new_value": 33.6,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 33.6,
+      "new_value": 33.59,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -921,20 +338,9 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 38.719365,
-      "new_value": 38.729365,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Vilnia",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 11.04,
-      "new_value": 11.03,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 38.729365,
+      "new_value": 38.719365,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -943,108 +349,20 @@
       "layer": "110 kV — ESO laisva yra, Litgrid yra",
       "file": "ESO_yra_Litgrid_yra.json",
       "field": "SuN1naktine",
-      "old_value": 26.130133999999956,
-      "new_value": 26.125133999999953,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 26.125133999999953,
+      "new_value": 26.125033999999957,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Žagarė",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaEEKI",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Zokniai",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaSUN1",
-      "old_value": 36.85,
-      "new_value": 36.8,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Zokniai",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "SuN1naktine",
-      "old_value": 45.188085,
-      "new_value": 45.153985000000006,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Zokniai",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid yra",
-      "file": "ESO_yra_Litgrid_yra.json",
-      "field": "LaisvaEEKI",
-      "old_value": 12.54,
-      "new_value": 12.52,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Marios",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid nėra",
-      "file": "ESO_yra_Litgrid_nera.json",
-      "field": "LaisvaSUN1",
-      "old_value": 66.14,
-      "new_value": 66.13,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Marios",
+      "name": "Danė",
       "voltage": "110 kV",
       "layer": "110 kV — ESO laisva yra, Litgrid nėra",
       "file": "ESO_yra_Litgrid_nera.json",
       "field": "SuN1naktine",
-      "old_value": 68.91457,
-      "new_value": 68.90957,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Surviliškis",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid nėra",
-      "file": "ESO_yra_Litgrid_nera.json",
-      "field": "LaisvaSUN1",
-      "old_value": 4.69,
-      "new_value": 4.66,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Surviliškis",
-      "voltage": "110 kV",
-      "layer": "110 kV — ESO laisva yra, Litgrid nėra",
-      "file": "ESO_yra_Litgrid_nera.json",
-      "field": "SuN1naktine",
-      "old_value": 5.1204005,
-      "new_value": 5.1074005,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Ąžuolynė",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "LaisvaSUN1",
-      "old_value": 4.28,
-      "new_value": 4.27,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 18.75546,
+      "new_value": 18.750460000000004,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -1053,20 +371,31 @@
       "layer": "110 kV — nevaldoma / saugios generacijos riba",
       "file": "ESO_nevaldoma.json",
       "field": "SuN1naktine",
-      "old_value": 16.860927499999985,
-      "new_value": 16.85332749999998,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 16.85332749999998,
+      "new_value": 16.852327499999987,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Gargždai",
+      "name": "Balbieriškis",
       "voltage": "110 kV",
       "layer": "110 kV — nevaldoma / saugios generacijos riba",
       "file": "ESO_nevaldoma.json",
       "field": "SuN1naktine",
-      "old_value": 12.291590000000038,
-      "new_value": 12.290590000000034,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 2.361382499999999,
+      "new_value": 2.3608824999999993,
+      "timestamp": "2026-12-17T10:58:51.367Z"
+    },
+    {
+      "type": "changed",
+      "name": "Dainai",
+      "voltage": "110 kV",
+      "layer": "110 kV — nevaldoma / saugios generacijos riba",
+      "file": "ESO_nevaldoma.json",
+      "field": "SuN1naktine",
+      "old_value": 11.007712500000011,
+      "new_value": 11.005712500000008,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -1075,163 +404,53 @@
       "layer": "110 kV — nevaldoma / saugios generacijos riba",
       "file": "ESO_nevaldoma.json",
       "field": "SuN1naktine",
-      "old_value": 22.229559999999992,
-      "new_value": 22.231059999999992,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 22.231059999999992,
+      "new_value": 22.230559999999993,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Gižai",
+      "name": "Krekenava",
       "voltage": "110 kV",
       "layer": "110 kV — nevaldoma / saugios generacijos riba",
       "file": "ESO_nevaldoma.json",
       "field": "SuN1naktine",
-      "old_value": 8.729985,
-      "new_value": 8.725035,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 15.638405000000002,
+      "new_value": 15.633630000000004,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Griškonys",
+      "name": "Kvietiškis",
       "voltage": "110 kV",
       "layer": "110 kV — nevaldoma / saugios generacijos riba",
       "file": "ESO_nevaldoma.json",
       "field": "SuN1naktine",
-      "old_value": 6.6457250000000005,
-      "new_value": 6.644725000000001,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 27.9489425,
+      "new_value": 27.9479425,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Kėdainiai",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 14.001525499999996,
-      "new_value": 13.996725499999997,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Kelmė",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 14.284320000000003,
-      "new_value": 14.283320000000002,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Kupiškis",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 14.664464999999995,
-      "new_value": 14.663464999999995,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Kybartai",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 21.3977925,
-      "new_value": 21.3967925,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Leipalingis",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 16.917575,
-      "new_value": 16.916574999999998,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Mažeikiai",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 11.292617500000002,
-      "new_value": 11.291617500000003,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Mockėnai",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 19.287327499999996,
-      "new_value": 19.286327499999995,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Palemonas",
+      "name": "Paberžė",
       "voltage": "110 kV",
       "layer": "110 kV — nevaldoma / saugios generacijos riba",
       "file": "ESO_nevaldoma.json",
       "field": "LaisvaSUN1",
-      "old_value": 27.57,
-      "new_value": 27.82,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 8.3,
+      "new_value": 8.29,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Palemonas",
+      "name": "Paberžė",
       "voltage": "110 kV",
       "layer": "110 kV — nevaldoma / saugios generacijos riba",
       "file": "ESO_nevaldoma.json",
       "field": "SuN1naktine",
-      "old_value": 45.674509499999985,
-      "new_value": 45.79950949999999,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Prienai",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 14.114252500000012,
-      "new_value": 14.11009250000001,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Rėkyva",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "LaisvaSUN1",
-      "old_value": 7,
-      "new_value": 6.99,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Rėkyva",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 12.23572,
-      "new_value": 12.225719999999999,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 12.713190000000004,
+      "new_value": 12.705190000000004,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -1240,97 +459,20 @@
       "layer": "110 kV — nevaldoma / saugios generacijos riba",
       "file": "ESO_nevaldoma.json",
       "field": "SuN1naktine",
-      "old_value": 13.808944999999953,
-      "new_value": 13.806944999999953,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 13.806944999999953,
+      "new_value": 13.803644999999953,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
-      "name": "Seda",
+      "name": "Salotė",
       "voltage": "110 kV",
       "layer": "110 kV — nevaldoma / saugios generacijos riba",
       "file": "ESO_nevaldoma.json",
       "field": "SuN1naktine",
-      "old_value": 17.0078575,
-      "new_value": 17.0068575,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Šeštokai",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 1.7387124999999966,
-      "new_value": 1.737712499999997,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Šilas",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 8.391480000000001,
-      "new_value": 8.39248,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Tauragė",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "LaisvaSUN1",
-      "old_value": 9.57,
-      "new_value": 9.79,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Tauragė",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 17.063160000000014,
-      "new_value": 17.187520000000013,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Tauralaukis",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 12.665945000000011,
-      "new_value": 12.664945000000014,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Tauralaukis",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "LaisvaEEKI",
-      "old_value": 0.95,
-      "new_value": 0.94,
-      "timestamp": "2026-12-16T15:25:07.294Z"
-    },
-    {
-      "type": "changed",
-      "name": "Ukmergė",
-      "voltage": "110 kV",
-      "layer": "110 kV — nevaldoma / saugios generacijos riba",
-      "file": "ESO_nevaldoma.json",
-      "field": "SuN1naktine",
-      "old_value": 23.203639999999996,
-      "new_value": 23.197639999999996,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 18.250612500000013,
+      "new_value": 18.248612500000014,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     },
     {
       "type": "changed",
@@ -1339,12 +481,502 @@
       "layer": "110 kV — nevaldoma / saugios generacijos riba",
       "file": "ESO_nevaldoma.json",
       "field": "SuN1naktine",
-      "old_value": 18.041942499999998,
-      "new_value": 18.0414425,
-      "timestamp": "2026-12-16T15:25:07.294Z"
+      "old_value": 18.0414425,
+      "new_value": 18.035942499999997,
+      "timestamp": "2026-12-17T10:58:51.367Z"
     }
   ],
   "history": [
+    {
+      "timestamp": "2026-12-17T10:58:51.367Z",
+      "changes_count": 44,
+      "changes": [
+        {
+          "type": "changed",
+          "name": "Kryžkalnis T-1",
+          "voltage": "35 kV",
+          "layer": "35 kV VE ESO",
+          "file": "35 kV.json",
+          "field": "Laisva_galia_35110_surib",
+          "old_value": 3.27,
+          "new_value": 3.26,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Ariogala T-1",
+          "voltage": "35 kV",
+          "layer": "35 kV VE ESO",
+          "file": "35 kV.json",
+          "field": "Laisva_galia_35110_surib",
+          "old_value": 5.03,
+          "new_value": 5.02,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Aerouostas",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 47.24,
+          "new_value": 47.23,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Aleksotas",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 9.07,
+          "new_value": 9.06,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Amaliai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 55.984385,
+          "new_value": 55.979385,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Eiguliai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 35.38,
+          "new_value": 35.39,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Eiguliai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 50.668734,
+          "new_value": 50.669734000000005,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Ekranas",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 19.41,
+          "new_value": 19.4,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Grigiškės",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaEEKI",
+          "old_value": 26.02,
+          "new_value": 26.01,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Jačionys",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaEEKI",
+          "old_value": 26.02,
+          "new_value": 26.01,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Jučiai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 4.71,
+          "new_value": 4.69,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Jučiai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 5.127685,
+          "new_value": 5.113685,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Laukuva",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 4.5864125,
+          "new_value": 4.5814125,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Lentvaris",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 17.87,
+          "new_value": 17.86,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Lentvaris",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 29.5351705,
+          "new_value": 29.530170499999997,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Lentvaris",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaEEKI",
+          "old_value": 26.02,
+          "new_value": 26.01,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Meškuičiai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 4.572545,
+          "new_value": 4.571545,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Pagiriai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 46.3,
+          "new_value": 46.29,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Raseiniai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 5.03,
+          "new_value": 5.02,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Rokiškis",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 15.36,
+          "new_value": 15.35,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Rudamina",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 30.414198500000012,
+          "new_value": 30.42071100000001,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Šilainiai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 17.92,
+          "new_value": 17.9,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Šilainiai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 40.39037949999996,
+          "new_value": 40.38637949999996,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Stiklas",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 51.52551000000001,
+          "new_value": 51.52451000000001,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Šventoji",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 5.3,
+          "new_value": 5.29,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "VE-2",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 46.81126850000001,
+          "new_value": 46.796308500000016,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Venta",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 14.67,
+          "new_value": 14.66,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Vidiškiai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 4.03,
+          "new_value": 4.02,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Vidiškiai",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 4.81395,
+          "new_value": 4.81895,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Vilijampolė",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "LaisvaSUN1",
+          "old_value": 33.6,
+          "new_value": 33.59,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Vilijampolė",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 38.729365,
+          "new_value": 38.719365,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Vilnia",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid yra",
+          "file": "ESO_yra_Litgrid_yra.json",
+          "field": "SuN1naktine",
+          "old_value": 26.125133999999953,
+          "new_value": 26.125033999999957,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Danė",
+          "voltage": "110 kV",
+          "layer": "110 kV — ESO laisva yra, Litgrid nėra",
+          "file": "ESO_yra_Litgrid_nera.json",
+          "field": "SuN1naktine",
+          "old_value": 18.75546,
+          "new_value": 18.750460000000004,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Ąžuolynė",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "SuN1naktine",
+          "old_value": 16.85332749999998,
+          "new_value": 16.852327499999987,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Balbieriškis",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "SuN1naktine",
+          "old_value": 2.361382499999999,
+          "new_value": 2.3608824999999993,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Dainai",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "SuN1naktine",
+          "old_value": 11.007712500000011,
+          "new_value": 11.005712500000008,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Garliava",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "SuN1naktine",
+          "old_value": 22.231059999999992,
+          "new_value": 22.230559999999993,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Krekenava",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "SuN1naktine",
+          "old_value": 15.638405000000002,
+          "new_value": 15.633630000000004,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Kvietiškis",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "SuN1naktine",
+          "old_value": 27.9489425,
+          "new_value": 27.9479425,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Paberžė",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "LaisvaSUN1",
+          "old_value": 8.3,
+          "new_value": 8.29,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Paberžė",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "SuN1naktine",
+          "old_value": 12.713190000000004,
+          "new_value": 12.705190000000004,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Riešė",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "SuN1naktine",
+          "old_value": 13.806944999999953,
+          "new_value": 13.803644999999953,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Salotė",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "SuN1naktine",
+          "old_value": 18.250612500000013,
+          "new_value": 18.248612500000014,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        },
+        {
+          "type": "changed",
+          "name": "Vidzgiris",
+          "voltage": "110 kV",
+          "layer": "110 kV — nevaldoma / saugios generacijos riba",
+          "file": "ESO_nevaldoma.json",
+          "field": "SuN1naktine",
+          "old_value": 18.0414425,
+          "new_value": 18.035942499999997,
+          "timestamp": "2026-12-17T10:58:51.367Z"
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-16T15:25:07.294Z",
       "changes_count": 122,
@@ -27574,11 +27206,6 @@
           "timestamp": "2026-11-17T13:28:43.076Z"
         }
       ]
-    },
-    {
-      "timestamp": "2026-11-16T12:47:06.579Z",
-      "changes_count": 0,
-      "changes": []
     }
   ]
 }
