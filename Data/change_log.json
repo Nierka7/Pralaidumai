@@ -1,7 +1,12 @@
 {
-  "last_update": "2026-12-19T10:03:59.569Z",
+  "last_update": "2026-12-20T10:10:18.880Z",
   "changes": [],
   "history": [
+    {
+      "timestamp": "2026-12-20T10:10:18.880Z",
+      "changes_count": 0,
+      "changes": []
+    },
     {
       "timestamp": "2026-12-19T10:03:59.569Z",
       "changes_count": 0,
@@ -22335,11 +22340,6 @@
     },
     {
       "timestamp": "2026-11-20T12:55:54.007Z",
-      "changes_count": 0,
-      "changes": []
-    },
-    {
-      "timestamp": "2026-11-19T13:12:09.029Z",
       "changes_count": 0,
       "changes": []
     }
