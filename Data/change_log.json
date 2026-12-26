@@ -1,7 +1,12 @@
 {
-  "last_update": "2026-12-25T11:33:29.868Z",
+  "last_update": "2026-12-26T10:59:35.025Z",
   "changes": [],
   "history": [
+    {
+      "timestamp": "2026-12-26T10:59:35.025Z",
+      "changes_count": 0,
+      "changes": []
+    },
     {
       "timestamp": "2026-12-25T11:33:29.868Z",
       "changes_count": 0,
@@ -25515,23 +25520,6 @@
           "old_value": 17.82423,
           "new_value": 17.82383,
           "timestamp": "2026-11-26T13:55:19.847Z"
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-11-25T14:25:30.943Z",
-      "changes_count": 1,
-      "changes": [
-        {
-          "type": "added",
-          "name": "Kuprioniškės",
-          "voltage": "110 kV",
-          "layer": "110 kV — ESO laisva yra, Litgrid yra",
-          "file": "ESO_yra_Litgrid_yra.json",
-          "field": null,
-          "old_value": null,
-          "new_value": null,
-          "timestamp": "2026-11-25T14:25:30.943Z"
         }
       ]
     }
